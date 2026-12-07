@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SetupCompleteView.swift
  * @description Final onboarding view with "Slide to Pawse" gesture.
  *              Validates permissions and transitions user to main dashboard.

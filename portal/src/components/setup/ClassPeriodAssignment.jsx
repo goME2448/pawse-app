@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ClassPeriodAssignment.jsx
  * @description Two-panel drag-drop interface for assigning EdLink classes
  *              to bell schedule periods

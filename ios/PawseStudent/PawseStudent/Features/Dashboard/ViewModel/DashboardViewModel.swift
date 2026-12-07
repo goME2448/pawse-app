@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DashboardViewModel.swift
  * @description ViewModel managing dashboard state, compliance checks,
  *              policy sync, and Live Activities integration.

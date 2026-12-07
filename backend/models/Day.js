@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Day.js
  * @description Represents a specific calendar date within a school's academic calendar
  */

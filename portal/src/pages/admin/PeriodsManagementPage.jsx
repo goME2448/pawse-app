@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PeriodsManagementPage.jsx
  * @description Schedule management page with tabs for bell schedules, calendar,
  *              class assignments, and period policies

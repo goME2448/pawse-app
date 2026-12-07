@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file loginHelper.js
  * @description Shared login completion helper used by password auth and passkey auth flows
  * @module utils/loginHelper

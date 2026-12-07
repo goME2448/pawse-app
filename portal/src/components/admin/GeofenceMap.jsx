@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file GeofenceMap.jsx
  * @description Interactive Leaflet map for drawing school geofence boundaries
  * @module portal/components/admin/GeofenceMap

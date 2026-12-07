@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ContentFilterPermissionView.swift
  * @description Permission request screen for Pawse's local DNS content filter (VPN).
  *              Follows the same visual pattern as NotificationPermissionRequestView,

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TeacherRoute.jsx
  * @description Route guard for teacher portal - requires teacher role authentication
  * @module portal/components/shared/TeacherRoute

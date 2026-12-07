@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AuthorizationStatus+Extensions.swift
  * @description Extension providing string representation for FamilyControls AuthorizationStatus.
  * @module Core/Utilities

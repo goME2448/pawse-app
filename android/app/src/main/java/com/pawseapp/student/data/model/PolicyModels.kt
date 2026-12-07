@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PolicyModels.kt
  * @description Data classes for the scheduled policy API response, including rules, exceptions, school hours, and geo-boundary
  * @module student/data/model

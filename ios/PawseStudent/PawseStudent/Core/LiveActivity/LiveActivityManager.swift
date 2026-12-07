@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file LiveActivityManager.swift
  * @description Manages Live Activity lifecycle for lock screen and Dynamic Island.
  *              Displays current period status, countdown, and restriction state.

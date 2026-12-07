@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ComplianceService.swift
  * @description Gathers device compliance data and sends heartbeat payloads to the backend.
  * @module Core/Services/Compliance

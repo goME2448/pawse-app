@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file CalendarAssignment.jsx
  * @description Calendar interface for assigning bell schedules to specific
  *              dates with drag-drop and click-to-paint functionality

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file adminSetupRoutes.js
  * @description Admin setup wizard endpoints - school onboarding and configuration
  * @route /api/admin/setup

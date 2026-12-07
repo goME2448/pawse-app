@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseControlCenterWidget.swift
  * @description iOS 18+ Control Center widget showing compact period status.
  *              Tap opens the Pawse app. Reuses data from the same App Group

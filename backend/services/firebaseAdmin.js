@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file firebaseAdmin.js
  * @description Firebase Admin SDK initialization singleton for sending FCM push notifications to Android devices
  * @module services/firebaseAdmin

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file accessTokenShape.test.js
  * @description Only a real access token opens the API. The middleware refused
  *              MFA tokens by name but let the 10-minute onboarding token (which

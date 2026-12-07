@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PermissionRequestScreen.kt
  * @description Reusable composable for each permission request step in onboarding.
  *              Features Goldie mascot with speech bubble, floating particles, bounce

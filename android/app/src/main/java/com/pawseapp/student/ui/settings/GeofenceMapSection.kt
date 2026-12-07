@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file GeofenceMapSection.kt
  * @description Campus boundary map section for settings — shows geofence polygon and user location during school hours
  * @module student/ui/settings

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file MappingPickerView.swift
  * @description FamilyActivityPicker integration for app/category selection.
  *              Handles picker selection, shield application, and verification.

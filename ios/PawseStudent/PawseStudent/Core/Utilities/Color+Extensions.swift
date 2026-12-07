@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Color+Extensions.swift
  * @description SwiftUI Color extensions for hex initialization and brand gradients.
  * @module Core/Utilities

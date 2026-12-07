@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file sharedUserWrites.test.js
  * @description An admin may change only the users whose home school is theirs.
  *              EdLink district sync gives a person who works at two schools a

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file refreshRateLimit.js
  * @description Rate limiters for the token-refresh endpoints, keyed so that a
  *              whole school behind one NAT address is not throttled as one client.

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SchoolInfo.swift
  * @description School and district information models for school selection during onboarding.
  * @module Core/Models

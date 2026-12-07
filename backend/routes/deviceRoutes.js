@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file deviceRoutes.js
  * @description Device management endpoints - push token registration and updates
  * @route /api/devices

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file MusicAppsManager.swift
  * @description Manager for music app mappings after initial setup.
  *              Allows students to add new music apps mid-semester.

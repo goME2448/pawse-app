@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file main.swift
  * @description Test harness for PawseNotificationService's token refresh and
  *              heartbeat retry logic. Compiles the SHIPPING extension source

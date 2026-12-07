@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file useDocumentTitle.js
  * @description Custom hook for setting the document title dynamically.
  *              Auto-detects Teacher Portal vs Admin Portal based on URL path.

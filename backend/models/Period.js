@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Period.js
  * @description Daily class period definitions with time slots, policy assignments, and block schedule support
  */

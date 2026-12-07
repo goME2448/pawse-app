@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file emailHtmlEscaping.test.js
  * @description Text a stranger typed must reach an email as text, not as HTML.
  *              The marketing site's contact form is public and its fields were

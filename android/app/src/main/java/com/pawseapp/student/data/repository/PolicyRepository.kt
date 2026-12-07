@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PolicyRepository.kt
  * @description Business logic for policy fetching, local caching, and period-based app state resolution
  * @module student/data/repository

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseActivityAttributes.swift
  * @description Data model for Live Activities on lock screen and Dynamic Island.
  *              Shared between main app and widget extension.

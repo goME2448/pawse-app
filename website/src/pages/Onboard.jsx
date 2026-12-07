@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Onboard.jsx
  * @description Student onboarding page - QR code landing page for app download
  * @module website/pages/Onboard

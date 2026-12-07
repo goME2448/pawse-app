@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Subprocessors.jsx
  * @description Lists all third-party subprocessors that process data on behalf of Pawse
  * @module website/pages/Subprocessors

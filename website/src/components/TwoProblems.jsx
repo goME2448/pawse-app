@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TwoProblems.jsx
  * @description Problem statement section showing teacher and student pain points
  * @module website/components/TwoProblems

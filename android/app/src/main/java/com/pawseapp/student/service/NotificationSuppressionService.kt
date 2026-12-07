@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file NotificationSuppressionService.kt
  * @description NotificationListenerService that suppresses notifications from blocked
  *              apps during restricted periods. Prevents students from seeing distracting

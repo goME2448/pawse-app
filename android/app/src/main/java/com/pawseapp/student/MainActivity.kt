@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file MainActivity.kt
  * @description Main activity entry point that hosts the Compose navigation graph
  * @module student

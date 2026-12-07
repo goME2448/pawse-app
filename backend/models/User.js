@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file User.js
  * @description User model with multi-role support (student/teacher/admin), EdLink integration, and authentication
  */

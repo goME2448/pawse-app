@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file GeofenceMapView.swift
  * @description Live map showing the school geofence boundary and student's current location.
  *              Includes on/off campus status badge and privacy disclaimer.

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file QrScannerScreen.kt
  * @description QR scanner with iOS-matching intro screen + CameraX/ML Kit scanner
  * @module student/ui/onboarding

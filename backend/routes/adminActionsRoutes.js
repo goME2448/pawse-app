@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file adminActionsRoutes.js
  * @description Admin action endpoints - emergency override for school-wide policy bypass
  * @route /api/admin/actions

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TeacherException.js
  * @description Temporary policy exceptions granted by teachers to students.
  *              Allows teachers to override blocking policies for specific students/periods.

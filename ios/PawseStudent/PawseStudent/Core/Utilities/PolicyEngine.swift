@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PolicyEngine.swift
  * @description Central engine for applying app restriction policies using Apple's Screen Time APIs.
  *              Handles DeviceActivityMonitor scheduling and ManagedSettings shield application.

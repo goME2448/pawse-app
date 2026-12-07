@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file LocationManager.swift
  * @description Handles location permission requests during onboarding setup.
  * @module Core/Services/Compliance

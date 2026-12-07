@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SchoolsPage.jsx
  * @description Super admin schools overview page with district filtering
  *              (data populated via EdLink sync)

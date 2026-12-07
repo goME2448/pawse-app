@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file NotificationInboxView.swift
  * @description In-app notification inbox accessible from the dashboard bell icon.
  * @module Features/Dashboard/View

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file edLinkService.js
  * @description Core EdLink API integration service - OAuth, data synchronization, and provider management
  * @module services/edLinkService

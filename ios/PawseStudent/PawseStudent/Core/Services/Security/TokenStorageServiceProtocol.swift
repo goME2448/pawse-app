@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TokenStorageServiceProtocol.swift
  * @description Protocol defining secure token storage operations.
  * @module Core/Services/Security

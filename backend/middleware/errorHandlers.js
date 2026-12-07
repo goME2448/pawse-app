@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file errorHandlers.js
  * @description The app's last two handlers: a JSON 404 for unknown routes and a
  *              JSON error handler that never sends a stack trace or an internal

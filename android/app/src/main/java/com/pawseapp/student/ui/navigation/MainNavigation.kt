@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file MainNavigation.kt
  * @description Custom floating pill tab bar with liquid-glass-style smooth sliding indicator
  * @module student/ui/navigation

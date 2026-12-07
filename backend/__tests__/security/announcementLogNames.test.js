@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file announcementLogNames.test.js
  * @description Names are encrypted on the user record, so the server log must
  *              not carry them either. An announcement's push title names its

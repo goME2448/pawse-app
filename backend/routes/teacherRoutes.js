@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file teacherRoutes.js
  * @description Teacher dashboard and class management endpoints
  * @route /api/teacher

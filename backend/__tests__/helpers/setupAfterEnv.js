@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file setupAfterEnv.js
  * @description Per-test-file lifecycle hooks that run inside the test framework
  * @module __tests__/helpers/setupAfterEnv

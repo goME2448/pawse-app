@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file policyItems.js
  * @description Policy configuration - app categories and individual apps for Screen Time restrictions
  * @module portal/config/policyItems

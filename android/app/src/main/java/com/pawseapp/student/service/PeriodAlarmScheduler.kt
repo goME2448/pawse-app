@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PeriodAlarmScheduler.kt
  * @description Schedules AlarmManager alarms at each period start/end for blocklist transitions
  * @module student/service

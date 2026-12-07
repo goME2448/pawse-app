@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file GeofenceManager.kt
  * @description Manages continuous GPS monitoring and campus presence detection via ray-casting point-in-polygon
  * @module student/data/repository

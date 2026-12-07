@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DashboardViewModel.kt
  * @description ViewModel for the main dashboard, managing policy state and countdown timer
  * @module student/ui/dashboard

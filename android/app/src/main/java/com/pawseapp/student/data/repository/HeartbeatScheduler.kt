@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file HeartbeatScheduler.kt
  * @description Proactive heartbeat timer with rate limiting, retry queue, and school-hours awareness
  * @module student/data/repository

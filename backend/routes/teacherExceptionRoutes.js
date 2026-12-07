@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file teacherExceptionRoutes.js
  * @description Teacher exception management - temporary policy overrides for students and classes
  * @route /api/teacher/exceptions

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Theme.kt
  * @description Compose MaterialTheme configuration - always dark purple theme
  * @module student/ui/theme

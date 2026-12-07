@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ScheduleView.swift
  * @description Timeline-style schedule view showing the day's periods
  *              with current period indicator and restriction status.

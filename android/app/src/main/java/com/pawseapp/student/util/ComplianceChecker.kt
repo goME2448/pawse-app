@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ComplianceChecker.kt
  * @description Checks device permissions and returns any compliance issues that need fixing
  * @module student/util

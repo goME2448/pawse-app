@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file checkProvider.js
  * @description Quick utility to check EdLink integration provider info and last sync stats
  * @module checkProvider

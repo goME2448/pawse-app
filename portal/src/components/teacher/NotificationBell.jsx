@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file NotificationBell.jsx
  * @description Notification bell icon with dropdown panel for teacher compliance alerts
  * @module portal/components/teacher/NotificationBell

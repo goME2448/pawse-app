@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file App.jsx
  * @description Main landing page with hero, stats, problem statements,
  *              solution overview, and CTA sections

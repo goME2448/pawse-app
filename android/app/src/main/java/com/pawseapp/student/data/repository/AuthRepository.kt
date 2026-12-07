@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AuthRepository.kt
  * @description Business logic for authentication, onboarding verification, and device registration
  * @module student/data/repository

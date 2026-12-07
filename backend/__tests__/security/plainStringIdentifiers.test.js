@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file plainStringIdentifiers.test.js
  * @description The unauthenticated phone endpoints look records up by values
  *              straight from the request body. The app-wide guard refuses "$"

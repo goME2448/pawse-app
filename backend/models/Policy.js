@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Policy.js
  * @description App blocking policy model - defines which apps/categories are blocked or allowed
  *              during periods. Supports whitelist (allow_specific) and blacklist (block_specific) modes.

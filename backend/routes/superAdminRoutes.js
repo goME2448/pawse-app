@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file superAdminRoutes.js
  * @description Super admin endpoints - district management and global settings
  * @route /api/super-admin

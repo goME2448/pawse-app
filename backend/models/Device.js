@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Device.js
  * @description Physical device records (iOS/Android) with platform identifiers and push tokens.
  */

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Announcement.js
  * @description Announcement model for teacher and admin broadcasts to students.
  *              Supports class-level, grade-level, and school-wide targeting with TTL expiry.

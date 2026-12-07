@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file StudentDetailModal.jsx
  * @description Modal displaying student details and compliance status with
  *              quick actions like granting texting exceptions

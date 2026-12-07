@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PackageResolver.kt
  * @description Translates platform-agnostic policy category/app keys into Android package names
  * @module student/data/resolver

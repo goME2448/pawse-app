@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file dev-backend.js
  * @description Boots the real backend with refresh-token rotation ON, against an
  *              in-memory Mongo, and seeds one enrolled student for the Android

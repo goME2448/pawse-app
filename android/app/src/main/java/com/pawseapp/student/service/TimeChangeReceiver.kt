@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TimeChangeReceiver.kt
  * @description BroadcastReceiver that triggers a heartbeat and sync when the system clock or timezone changes
  * @module student/service

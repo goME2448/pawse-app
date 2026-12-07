@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file UserProfile.swift
  * @description Complete user profile model returned from `/api/users/me`.
  * @module Core/Models

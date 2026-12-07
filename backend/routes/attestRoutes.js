@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file attestRoutes.js
  * @description App Attest verification endpoints - iOS hardware-backed attestation
  * @route /api/attest

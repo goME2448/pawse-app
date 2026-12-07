@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TokenAuthenticator.kt
  * @description OkHttp Authenticator that automatically refreshes expired JWT access tokens
  * @module student/data/api

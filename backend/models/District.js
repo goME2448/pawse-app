@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file District.js
  * @description Mongoose model for school districts in multi-tenant organizational hierarchy
  */

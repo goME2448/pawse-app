@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file secretsLoader.test.js
  * @description Resolution order for the backend's environment file, and the
  *              guard that keeps production credentials out of test processes.

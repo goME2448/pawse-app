@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file accountStatus.js
  * @description The account states that are locked out of every way in.
  * @module utils/accountStatus

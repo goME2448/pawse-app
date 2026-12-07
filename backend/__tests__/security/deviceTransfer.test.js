@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file deviceTransfer.test.js
  * @description Moving a student's enrollment to a new phone. The route crashed
  *              on every call (it used mongoose without importing it), which

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file adminUpdateAllowlists.test.js
  * @description Admin update routes must accept only the fields an admin is
  *              meant to edit. Three of them copied the request body into the

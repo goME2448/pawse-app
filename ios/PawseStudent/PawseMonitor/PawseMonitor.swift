@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseMonitor.swift
  * @description DeviceActivityMonitor extension that handles period transitions and applies restrictions.
  * @module PawseMonitor

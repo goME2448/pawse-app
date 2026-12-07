@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file teacherStudentRoutes.js
  * @description Teacher student management endpoints - onboarding code regeneration and roster printing
  * @route /api/teacher/students

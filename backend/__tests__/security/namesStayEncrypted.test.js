@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file namesStayEncrypted.test.js
  * @description Names are encrypted on the user record, so copies of them must not
  *              sit in plain text elsewhere. A super admin's edit of an admin

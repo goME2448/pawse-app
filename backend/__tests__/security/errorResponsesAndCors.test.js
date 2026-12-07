@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file errorResponsesAndCors.test.js
  * @description Errors answer in JSON with nothing internal in them, and only the
  *              real https sites may call the API from a browser.

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TrustedDevice.js
  * @description "Remember this device" tokens for teacher/admin login convenience.
  *              30-day cookie-based device trust with automatic cleanup.

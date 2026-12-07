@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AccommodationDetailModal.jsx
  * @description Modal showing full accommodation request details for admins
  * @module portal/components/admin/AccommodationDetailModal

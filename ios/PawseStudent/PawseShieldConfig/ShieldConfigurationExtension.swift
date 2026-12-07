@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ShieldConfigurationExtension.swift
  * @description Pure UI configuration for shield overlays during policy enforcement
  *              and onboarding verification. Shows match (green/checkmark) or

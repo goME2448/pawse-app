@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file policyRoutes.js
  * @description Student policy resolution system - determines current app restrictions based on time, class, and exceptions
  * @route /api/policy

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file sessionTokenDefaults.test.js
  * @description With no configuration at all, a student session uses a one-hour
  *              access token and refresh tokens rotate on every use. These used to

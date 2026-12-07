@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DevMenu.jsx
  * @description Development-only floating menu for testing utilities
  * @module portal/components/shared/DevMenu

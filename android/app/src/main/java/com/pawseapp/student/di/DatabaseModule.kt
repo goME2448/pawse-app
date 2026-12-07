@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DatabaseModule.kt
  * @description Hilt DI module for Room database and DAO providers
  * @module student/di

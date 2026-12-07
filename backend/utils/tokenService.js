@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file tokenService.js
  * @description Issuance, rotation and revocation of student session tokens.
  * @module utils/tokenService

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TeacherPolicyEditor.jsx
  * @description Modal form for creating/editing teacher class policies
  * @module portal/components/teacher/TeacherPolicyEditor

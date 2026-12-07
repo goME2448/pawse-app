@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DomainMapResponse.swift
  * @description Response model for the GET /api/policy/domain-map endpoint.
  * @module Core/Models

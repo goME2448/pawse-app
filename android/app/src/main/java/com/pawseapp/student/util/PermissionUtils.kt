@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PermissionUtils.kt
  * @description Utility functions for checking runtime and special permissions
  * @module student/util

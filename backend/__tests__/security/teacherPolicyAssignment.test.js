@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file teacherPolicyAssignment.test.js
  * @description A teacher may attach their own app policy only to classes they
  *              teach. The update route wrote the policy onto the requested

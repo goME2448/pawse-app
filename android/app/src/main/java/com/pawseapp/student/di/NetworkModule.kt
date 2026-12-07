@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file NetworkModule.kt
  * @description Hilt DI module for networking layer (Retrofit, OkHttp, Gson, interceptors)
  * @module student/di

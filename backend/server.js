@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file server.js
  * @description Server entrypoint - connects to MongoDB, starts Express, and launches background jobs
  * @module server

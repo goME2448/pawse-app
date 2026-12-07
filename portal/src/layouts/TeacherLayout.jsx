@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TeacherLayout.jsx
  * @description Teacher portal layout with mobile-first navigation drawer and emergency override toggle
  * @module portal/layouts/TeacherLayout

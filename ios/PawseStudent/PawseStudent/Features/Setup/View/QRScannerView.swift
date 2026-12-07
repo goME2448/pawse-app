@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file QRScannerView.swift
  * @description QR code scanner view using AVFoundation camera integration.
  *              Includes QRCodeScannerSheet and QRScannerViewController.

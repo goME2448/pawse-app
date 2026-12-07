@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DeviceNameUtils.kt
  * @description Maps raw Android Build.MODEL strings to human-readable marketing names
  * @module student/util

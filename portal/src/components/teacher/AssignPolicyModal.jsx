@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AssignPolicyModal.jsx
  * @description Modal for assigning a teacher policy to multiple classes,
  *              with multi-select dropdown sorted by period time

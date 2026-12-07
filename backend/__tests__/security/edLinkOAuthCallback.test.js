@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file edLinkOAuthCallback.test.js
  * @description The legacy EdLink OAuth callback had no CSRF state validation and
  *              would exchange any attacker-supplied code using our client secret.

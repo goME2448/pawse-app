@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PasswordSetSuccessPage.jsx
  * @description Success confirmation page shown after password setup
  * @module portal/pages/auth/PasswordSetSuccessPage

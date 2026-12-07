@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AuthResponse.swift
  * @description Authentication response model from device registration endpoint.
  * @module Core/Models

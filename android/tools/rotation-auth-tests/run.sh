@@ -1,7 +1,6 @@
 #!/bin/sh
 #
 # Pawse - K-12 Smartphone Management System
-# Copyright (c) 2025-2026 Jackson Thorn
 #
 # Boots the real backend (which always rotates refresh tokens) against an in-memory
 # Mongo, then runs TokenRotationLiveBackendTest against it.

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ErrorBoundary.jsx
  * @description React Error Boundary - catches component errors and displays fallback UI
  * @module portal/components/shared/ErrorBoundary

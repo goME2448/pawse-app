@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file periodTemplates.js
  * @description Pre-configured bell schedule templates for common school schedule types
  * @module services/periodTemplates

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ExtensionHeartbeatClient.swift
  * @description Networking for the notification service extension: posting a
  *              compliance heartbeat and refreshing the access token it needs.

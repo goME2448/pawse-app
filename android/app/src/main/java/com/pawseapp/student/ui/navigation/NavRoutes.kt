@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file NavRoutes.kt
  * @description Navigation route and tab definitions for the student app
  * @module student/ui/navigation

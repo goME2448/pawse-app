@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TeacherPolicy.js
  * @description Teacher-created custom policies - allows teachers to create and assign
  *              their own app blocking policies to classes they teach.

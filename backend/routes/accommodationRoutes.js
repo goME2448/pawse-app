@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file accommodationRoutes.js
  * @description API endpoints for managing student accommodations (IEP/504, medical, assistive tech).
  *              Teachers can request accommodations, admins approve/deny.

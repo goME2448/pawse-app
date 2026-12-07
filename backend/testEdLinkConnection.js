@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file testEdLinkConnection.js
  * @description EdLink API connection testing utility - validates credentials and tests 7 core endpoints
  * @module testEdLinkConnection

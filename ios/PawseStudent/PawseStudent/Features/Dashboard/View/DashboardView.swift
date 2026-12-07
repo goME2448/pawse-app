@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DashboardView.swift
  * @description Main dashboard showing current period, restriction status,
  *              and allowed apps with pull-to-refresh policy sync.

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file webhookAuthMiddleware.js
  * @description HMAC signature verification for inbound third-party webhooks.
  * @module middleware/webhookAuthMiddleware

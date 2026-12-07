@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file refreshTokenRotation.test.js
  * @description Refresh-token rotation: consuming a refresh token issues a
  *              replacement and retires the old one. Always on; there is no

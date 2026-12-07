@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file NotificationService.swift
  * @description UNNotificationServiceExtension that reads compliance state from App Group
  *              and POSTs it to the backend. Fires even when the main app is force-quit.

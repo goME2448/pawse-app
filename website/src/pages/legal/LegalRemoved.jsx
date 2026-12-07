@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file LegalRemoved.jsx
  * @description Stand-in for the legal documents (privacy policy, terms, COPPA
  *              notices, data protection addendum), which are not part of the

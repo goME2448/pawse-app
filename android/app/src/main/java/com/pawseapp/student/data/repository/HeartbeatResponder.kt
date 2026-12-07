@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file HeartbeatResponder.kt
  * @description Gathers device state and sends heartbeat responses to the backend
  * @module student/data/repository

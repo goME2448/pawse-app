@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file validateObjectId.js
  * @description Middleware to validate MongoDB ObjectId URL parameters
  * @module middleware/validateObjectId

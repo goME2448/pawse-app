@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AppState.swift
  * @description UI state models for the student dashboard including restriction status,
  *              period context, and allowed items display.

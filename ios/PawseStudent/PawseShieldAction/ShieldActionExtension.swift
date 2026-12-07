@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ShieldActionExtension.swift
  * @description Minimal shield button handler. Writes verification outcome to
  *              UserDefaults, posts a Darwin notification, and immediately calls

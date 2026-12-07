@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TeacherDashboardPage.jsx
  * @description Teacher's daily schedule view with real-time period cards,
  *              student compliance desk grid, and exception management

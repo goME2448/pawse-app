@@ -2,8 +2,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file devSyncSingleSchool.js
  * @description Development CLI tool for syncing EdLink sandbox data to local database
  * @module devSyncSingleSchool

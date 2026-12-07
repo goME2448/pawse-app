@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file MusicSelectionView.swift
  * @description Optional music app selection (up to 3) for study time allowances.
  *              Selected apps may be permitted during certain class periods.

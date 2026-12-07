@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file fieldEncryption.js
  * @description Application-layer encryption for individual document fields
  *              (student and staff names). Values are stored as AES-256-GCM

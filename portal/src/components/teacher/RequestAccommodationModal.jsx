@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file RequestAccommodationModal.jsx
  * @description Modal for teachers to request student accommodations (IEP/504, medical, assistive tech)
  * @module portal/components/teacher/RequestAccommodationModal

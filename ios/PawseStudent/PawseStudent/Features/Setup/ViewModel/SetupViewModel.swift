@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SetupViewModel.swift
  * @description ViewModel managing multi-step student onboarding flow.
  *              Handles QR/manual registration, permissions, and app mapping.

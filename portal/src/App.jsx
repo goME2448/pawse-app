@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file App.jsx
  * @description Root application component - defines routing structure for all user roles
  * @module portal/App

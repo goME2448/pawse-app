@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TokenManager.kt
  * @description Secure token and session storage backed by EncryptedSharedPreferences
  * @module student/data/local

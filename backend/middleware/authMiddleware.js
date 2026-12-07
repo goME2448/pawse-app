@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file authMiddleware.js
  * @description JWT authentication middleware - validates Bearer tokens and populates req.user
  * @module middleware/authMiddleware

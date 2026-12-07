@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file GeoJSON.swift
  * @description Models for GeoJSON geometry objects used in school geofencing.
  *              Supports Polygon, MultiPolygon, and FeatureCollection types.

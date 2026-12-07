@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ComplianceDashboardPage.jsx
  * @description Real-time compliance monitoring dashboard for school administrators
  * @module portal/pages/admin/ComplianceDashboardPage

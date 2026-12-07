@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file tokenRevocation.test.js
  * @description Student access tokens carry a token_version claim so they can be
  *              revoked server-side before their natural expiry.

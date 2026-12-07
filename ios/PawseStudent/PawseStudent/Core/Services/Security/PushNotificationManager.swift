@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PushNotificationManager.swift
  * @description Manages the device push notification token for APNs.
  * @module Core/Services/Security

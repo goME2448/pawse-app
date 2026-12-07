@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file nameEncryption.test.js
  * @description Student and staff names are stored as ciphertext, so a copy of
  *              the database (a leaked backup, a misconfigured Atlas user) no

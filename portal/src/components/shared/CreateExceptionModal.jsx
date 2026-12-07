@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file CreateExceptionModal.jsx
  * @description Modal for creating policy exceptions (allow apps/categories for class)
  * @module portal/components/shared/CreateExceptionModal

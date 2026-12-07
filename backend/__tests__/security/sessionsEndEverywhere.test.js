@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file sessionsEndEverywhere.test.js
  * @description Logging out, and setting a new password through a reset link,
  *              must end every session the account holds, including access

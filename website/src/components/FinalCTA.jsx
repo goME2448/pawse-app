@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file FinalCTA.jsx
  * @description Final call-to-action section with resource downloads and demo button
  * @module website/components/FinalCTA

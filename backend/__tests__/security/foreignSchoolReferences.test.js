@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file foreignSchoolReferences.test.js
  * @description An admin may link only their own school's courses, terms and bell
  *              periods to their classes and periods. The class routes checked

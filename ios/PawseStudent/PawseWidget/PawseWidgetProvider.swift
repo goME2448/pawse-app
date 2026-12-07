@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseWidgetProvider.swift
  * @description TimelineProvider, Entry, and Views for the Pawse home screen widget.
  *              Reads ScheduledPolicyResponse from App Group UserDefaults to display

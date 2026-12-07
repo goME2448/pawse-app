@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ScreenTimePermissionRequestView.swift
  * @description View requesting FamilyControls Screen Time permission.
  *              Required for app blocking functionality.

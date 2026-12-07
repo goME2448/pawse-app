@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Calendar.js
  * @description Academic calendar model - represents a school year with start/end dates
  *              and collection of Days. EdLink integration supported by 8 providers.

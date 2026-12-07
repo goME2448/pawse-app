@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file emailService.js
  * @description AWS SES email service for transactional emails (password setup, reset, MFA, notifications)
  * @module services/emailService

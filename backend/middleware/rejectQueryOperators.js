@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file rejectQueryOperators.js
  * @description Refuses any request whose JSON body, query string or cookies carry
  *              a key that MongoDB would read as a query operator.

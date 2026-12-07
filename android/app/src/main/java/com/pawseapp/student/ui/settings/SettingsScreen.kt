@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SettingsScreen.kt
  * @description Settings screen matching iOS design: gradient, TeacherOwl, dark cards, info rows
  * @module student/ui/settings

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file adminPolicyRoutes.js
  * @description Admin policy management endpoints - create and manage app blocking policies
  * @route /api/admin/policies

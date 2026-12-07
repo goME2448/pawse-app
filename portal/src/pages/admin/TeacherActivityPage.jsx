@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TeacherActivityPage.jsx
  * @description Admin page for managing teacher permissions and viewing exception usage stats
  * @module portal/pages/admin/TeacherActivityPage

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseNavHost.kt
  * @description Root navigation host that routes between onboarding and main app flows
  * @module student/ui/navigation

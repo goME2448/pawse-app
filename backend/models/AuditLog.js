@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AuditLog.js
  * @description Audit trail for administrative actions with 7-year retention for FERPA compliance.
  *              Tracks super admin, admin, and teacher actions for compliance and security.

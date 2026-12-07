@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file adminComplianceRoutes.js
  * @description Admin compliance monitoring endpoints - real-time device compliance status
  * @route /api/admin/compliance

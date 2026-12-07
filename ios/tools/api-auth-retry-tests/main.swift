@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file main.swift
  * @description Test harness for the main app's AuthorizedRequestRetry: the
  *              refresh-once-and-resend path the compliance heartbeat and the

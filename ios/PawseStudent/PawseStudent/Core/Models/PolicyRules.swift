@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PolicyRules.swift
  * @description Defines the structure for policy restriction rules that specify
  *              which apps and categories to block or allow.

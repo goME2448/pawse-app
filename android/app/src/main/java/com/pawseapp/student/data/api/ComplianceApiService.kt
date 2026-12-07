@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ComplianceApiService.kt
  * @description Retrofit interface for compliance-related API endpoints
  * @module student/data/api

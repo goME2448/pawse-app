@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseLiveActivityLiveActivity.swift
  * @description Live Activity widget for displaying current period status on lock screen and Dynamic Island.
  * @module PawseLiveActivity

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseStudentApp.swift
  * @description Main app entry point with universal link handling
  *              and AppDelegate for push notifications.

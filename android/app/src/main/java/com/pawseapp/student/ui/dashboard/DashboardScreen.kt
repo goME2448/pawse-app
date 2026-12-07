@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DashboardScreen.kt
  * @description Main dashboard screen matching iOS design: gradient background, mascot, status, countdown, progress bar
  * @module student/ui/dashboard

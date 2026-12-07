@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file CachedPolicyEntity.kt
  * @description Room entity for locally cached scheduled policy data
  * @module student/data/db/entity

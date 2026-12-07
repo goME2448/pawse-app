@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file MappingView.swift
  * @description Presents current app/category to be mapped with explanation.
  *              User proceeds to picker selection after understanding the item.

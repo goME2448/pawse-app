@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file LegalAcceptancePage.jsx
  * @description Click-through legal acceptance page shown to new users before accessing the portal.
  *              Admins must accept T&C + DPA + Direct Notice. Teachers must accept T&C only.

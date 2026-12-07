@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file RefreshToken.js
  * @description JWT refresh token storage with automatic expiration cleanup.
  *              Enables long-lived sessions with short-lived access tokens.

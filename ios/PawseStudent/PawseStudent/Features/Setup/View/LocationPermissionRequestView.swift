@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file LocationPermissionRequestView.swift
  * @description View requesting location permission for geofencing.
  *              Enables automatic unlock when student leaves school property.

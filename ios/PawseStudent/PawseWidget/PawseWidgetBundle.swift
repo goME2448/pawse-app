@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseWidgetBundle.swift
  * @description Entry point for the Pawse Widget extension. Registers home screen
  *              and Control Center widgets.

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file onboardingResetLogsOut.test.js
  * @description Resetting a student's onboarding (a new or lost phone) must log
  *              the old phone out. The teacher reset deleted the enrollment but

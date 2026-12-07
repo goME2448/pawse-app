@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file authRoutes.js
  * @description Authentication and authorization endpoints - login, registration, token management
  * @route /api/auth

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file adminCalendarRoutes.js
  * @description Admin calendar management endpoints - school calendar and special schedules
  * @route /api/admin/calendar

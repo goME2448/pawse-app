@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SetupPage.jsx
  * @description Full-page setup wizard container shown after EdLink sync
  *              when schedule_setup_completed = false

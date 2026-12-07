@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file JSONDecoder+Extensions.swift
  * @description Custom date decoding strategy for ISO 8601 dates with optional fractional seconds.
  * @module Core/Utilities

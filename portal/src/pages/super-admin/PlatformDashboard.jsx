@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PlatformDashboard.jsx
  * @description Super admin Command Center dashboard with platform health,
  *              per-school status, compliance trends, and activity feed

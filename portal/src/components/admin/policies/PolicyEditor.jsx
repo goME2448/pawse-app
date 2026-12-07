@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PolicyEditor.jsx
  * @description Modal form for creating and editing app restriction policies
  * @module portal/components/admin/policies/PolicyEditor

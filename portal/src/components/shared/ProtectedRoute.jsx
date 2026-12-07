@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ProtectedRoute.jsx
  * @description Route guard for admin portal - requires authentication and redirects by user role
  * @module portal/components/shared/ProtectedRoute

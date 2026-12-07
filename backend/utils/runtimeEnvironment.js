@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file runtimeEnvironment.js
  * @description One answer to "is this a developer's machine?", failing safe.
  * @module utils/runtimeEnvironment

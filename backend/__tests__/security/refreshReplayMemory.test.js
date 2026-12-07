@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file refreshReplayMemory.test.js
  * @description A refresh token presented again after it was used ends every
  *              session the account has, because two parties held one token and

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SendAnnouncementModal.jsx
  * @description Modal for teachers and admins to send announcements to students
  * @module portal/components/shared/SendAnnouncementModal

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file refreshEndpointRoles.test.js
  * @description Each refresh route serves one kind of account. The student
  *              route never checked, so a teacher's or admin's refresh token

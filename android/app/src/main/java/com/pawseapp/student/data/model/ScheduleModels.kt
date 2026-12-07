@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ScheduleModels.kt
  * @description Data classes for the daily bell schedule API response
  * @module student/data/model

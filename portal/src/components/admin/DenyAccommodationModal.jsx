@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DenyAccommodationModal.jsx
  * @description Modal for admins to deny accommodation requests with reason
  * @module portal/components/admin/DenyAccommodationModal

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file WelcomeBackView.swift
  * @description Shown when a returning student is recognized via IDFV or iCloud
  *              recovery. Lets them continue setup or switch to QR for a different student.

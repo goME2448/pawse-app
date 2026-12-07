@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SettingsView.swift
  * @description Settings screen showing student profile, authorization status,
  *              and logout functionality.

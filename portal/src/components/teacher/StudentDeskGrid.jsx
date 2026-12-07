@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file StudentDeskGrid.jsx
  * @description Visual grid display of student compliance status styled as classroom desks
  * @module portal/components/teacher/StudentDeskGrid

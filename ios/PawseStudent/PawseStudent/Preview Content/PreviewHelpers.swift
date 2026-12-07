@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PreviewHelpers.swift
  * @description Helper functions for SwiftUI previews.
  *              Creates service instances for preview providers.

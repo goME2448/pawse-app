@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseForegroundService.kt
  * @description Foreground service maintaining a persistent notification and triggering policy enforcement
  * @module student/service

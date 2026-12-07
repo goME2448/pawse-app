@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Type.kt
  * @description Material 3 typography scale with Nunito rounded font family
  * @module student/ui/theme

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SettingsViewModel.swift
  * @description ViewModel managing settings state, profile loading,
  *              authorization status display, and logout handling.

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file refreshTokenReuseGrace.test.js
  * @description The reuse grace that makes always-on refresh-token rotation safe.
  *              A refresh token presented twice inside the grace window returns the

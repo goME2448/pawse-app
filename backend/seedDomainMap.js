@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file seedDomainMap.js
  * @description Seeds or updates the global DomainCategoryMap document in MongoDB.
  * @module seedDomainMap

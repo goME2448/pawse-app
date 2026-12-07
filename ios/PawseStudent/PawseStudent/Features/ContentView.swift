@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ContentView.swift
  * @description Root app view managing authentication state and routing
  *              between SetupFlowView (onboarding) and MainTabView (dashboard).

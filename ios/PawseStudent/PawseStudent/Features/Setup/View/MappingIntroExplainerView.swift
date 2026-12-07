@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file MappingIntroExplainerView.swift
  * @description Intro to app selection: explains what/why.
  *              Targets students ages 10-18.

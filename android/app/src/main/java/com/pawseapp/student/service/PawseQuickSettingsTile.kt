@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseQuickSettingsTile.kt
  * @description Quick Settings tile showing current period status in the notification shade.
  *              Reads from the same SharedPreferences that PolicySyncManager writes to for

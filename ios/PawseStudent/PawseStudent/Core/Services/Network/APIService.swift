@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file APIService.swift
  * @description Implementation of the API service for backend communication.
  * @module Core/Services/Network

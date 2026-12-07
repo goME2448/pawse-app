@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SettingsViewModel.kt
  * @description ViewModel for the settings screen, managing user profile and geofence map state
  * @module student/ui/settings

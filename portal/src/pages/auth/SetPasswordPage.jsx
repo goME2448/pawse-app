@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SetPasswordPage.jsx
  * @description Password setup page for new users via invite token,
  *              validates token and allows setting initial password

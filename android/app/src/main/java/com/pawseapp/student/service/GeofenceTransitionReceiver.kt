@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file GeofenceTransitionReceiver.kt
  * @description BroadcastReceiver for GeofencingClient enter/exit transitions
  * @module student/service

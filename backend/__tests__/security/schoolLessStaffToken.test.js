@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file schoolLessStaffToken.test.js
  * @description A staff token that names no school must not reach school-scoped
  *              routes. Every newly invited admin holds one until EdLink creates

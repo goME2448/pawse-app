@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file roleMiddleware.js
  * @description Role-based access control (RBAC) middleware - enforces user type permissions
  * @module middleware/roleMiddleware

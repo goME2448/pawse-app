@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AppModule.kt
  * @description Hilt DI module providing encrypted SharedPreferences and the AES-256 MasterKey
  * @module student/di

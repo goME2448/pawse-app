@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ContactForm.jsx
  * @description Demo request form with school info, name, email, and role fields
  * @module website/ContactForm

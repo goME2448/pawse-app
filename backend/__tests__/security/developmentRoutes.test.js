@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file developmentRoutes.test.js
  * @description Developer tools must not exist on a server unless NODE_ENV says,
  *              explicitly, that it is a developer's machine. Every check used to

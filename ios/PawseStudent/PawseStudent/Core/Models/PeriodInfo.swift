@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PeriodInfo.swift
  * @description Model representing a single period within a daily schedule.
  * @module Core/Models

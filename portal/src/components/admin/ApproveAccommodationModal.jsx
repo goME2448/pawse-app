@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ApproveAccommodationModal.jsx
  * @description Streamlined modal for admins to approve accommodation requests
  * @module portal/components/admin/ApproveAccommodationModal

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file GoldieComponents.kt
  * @description Shared reusable Goldie mascot components for onboarding screens.
  *              Includes floating particles, speech bubble,

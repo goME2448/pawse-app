@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file UsersPage.jsx
  * @description User management page for viewing and editing staff and students,
  *              with EdLink sync status indicators and dynamic identifier columns

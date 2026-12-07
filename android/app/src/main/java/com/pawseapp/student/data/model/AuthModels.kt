@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AuthModels.kt
  * @description Data classes for authentication requests and responses (onboarding, device registration, token refresh)
  * @module student/data/model

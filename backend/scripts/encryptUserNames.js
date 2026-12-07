@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file encryptUserNames.js
  * @description One-off migration: encrypt the names that were stored in plain
  *              text before field encryption was switched on.

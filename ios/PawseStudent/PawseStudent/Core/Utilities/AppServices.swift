@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AppServices.swift
  * @description Dependency injection container for core application services.
  * @module Core/Utilities

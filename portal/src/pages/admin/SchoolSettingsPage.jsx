@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SchoolSettingsPage.jsx
  * @description School settings page for viewing school info and configuring
  *              geofence boundaries

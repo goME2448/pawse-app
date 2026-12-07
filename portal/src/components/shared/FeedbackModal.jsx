@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file FeedbackModal.jsx
  * @description Modal for submitting user feedback, bug reports, and suggestions
  * @module portal/components/shared/FeedbackModal

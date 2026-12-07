@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DomainCategoryMap.js
  * @description Global domain-to-category mapping for DNS-based compliance monitoring
  * @module models/DomainCategoryMap

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DailySchedule.swift
  * @description Model representing a day's schedule of periods.
  * @module Core/Models

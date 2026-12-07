@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PrintableRoster.jsx
  * @description Printable student roster with QR codes for device onboarding
  * @module portal/components/shared/PrintableRoster

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ComplianceEscalationManager.swift
  * @description Manages escalating notification system when Screen Time is disabled.
  * @module Core/Services

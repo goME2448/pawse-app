@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file DeviceRegistrationInfo.swift
  * @description Device information payload sent during registration.
  * @module Core/Models

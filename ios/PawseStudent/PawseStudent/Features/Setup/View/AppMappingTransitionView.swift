@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AppMappingTransitionView.swift
  * @description Transition screen between category and individual app mapping.
  *              Encourages the student and explains the search bar.

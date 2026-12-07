@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file MainTabView.swift
  * @description Root tab navigation for authenticated students.
  *              Contains Dashboard, Schedule, and Settings tabs.

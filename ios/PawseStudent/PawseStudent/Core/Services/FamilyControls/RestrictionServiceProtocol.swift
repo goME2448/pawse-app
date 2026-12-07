@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file RestrictionServiceProtocol.swift
  * @description Protocol and error types for Screen Time restriction management.
  * @module Core/Services/FamilyControls

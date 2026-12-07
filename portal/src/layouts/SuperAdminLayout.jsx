@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SuperAdminLayout.jsx
  * @description Super admin portal layout with mobile-first drawer navigation for multi-tenant management
  * @module portal/layouts/SuperAdminLayout

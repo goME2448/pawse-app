@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SetupCompleteScreen.kt
  * @description Final onboarding screen featuring Goldie with speech bubble,
  *              floating particles, "All Done!" title, orange warning card,

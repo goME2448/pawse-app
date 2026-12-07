@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ScheduledPolicyResponse.swift
  * @description Models for the `/api/policy/scheduled` endpoint response.
  *              Contains the full day's schedule with pre-resolved policies for each period,

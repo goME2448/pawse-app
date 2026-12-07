@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file QROnboardingData.kt
  * @description Data model for QR code onboarding payload with base64 decoding and URL extraction.
  *              Matches the backend's PrintableRoster QR code generation format.

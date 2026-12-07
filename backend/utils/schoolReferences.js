@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file schoolReferences.js
  * @description Checks that the course, sessions and periods a request links to a
  *              record all belong to the requester's school.

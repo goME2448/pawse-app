@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SetupFlowView.swift
  * @description Main container view for the multi-step student onboarding flow.
  *              Routes between setup steps based on SetupViewModel state.

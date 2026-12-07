@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ScheduleViewModel.kt
  * @description ViewModel for the daily schedule screen, fetching and exposing period data
  * @module student/ui/schedule

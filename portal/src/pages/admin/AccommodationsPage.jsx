@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AccommodationsPage.jsx
  * @description Admin page for managing student accommodation requests
  * @module portal/pages/admin/AccommodationsPage

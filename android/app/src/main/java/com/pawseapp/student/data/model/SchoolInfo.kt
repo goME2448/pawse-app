@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file SchoolInfo.kt
  * @description Data classes for school and district API responses
  * @module student/data/model

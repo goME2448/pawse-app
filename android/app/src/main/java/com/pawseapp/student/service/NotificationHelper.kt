@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file NotificationHelper.kt
  * @description Utility object for creating notification channels and building foreground notifications
  * @module student/service

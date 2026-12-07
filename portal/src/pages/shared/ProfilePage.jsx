@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ProfilePage.jsx
  * @description User profile management page for updating personal information
  *              and requesting password resets (shared across all user types)

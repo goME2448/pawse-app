@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file StudentForm.jsx
  * @description Form component for creating/editing student accounts
  * @module portal/components/admin/StudentForm

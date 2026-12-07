@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file LoginPage.jsx
  * @description Multi-step login page with email verification, password auth,
  *              and optional MFA code verification

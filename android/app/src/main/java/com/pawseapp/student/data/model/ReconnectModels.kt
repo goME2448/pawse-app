@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ReconnectModels.kt
  * @description Data classes for the device reconnection flow (reinstall detection via ANDROID_ID)
  * @module student/data/model

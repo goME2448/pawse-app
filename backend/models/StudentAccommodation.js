@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file StudentAccommodation.js
  * @description Long-term accessibility accommodations for students with IEP/504 plans,
  *              medical needs, or assistive technology requirements.

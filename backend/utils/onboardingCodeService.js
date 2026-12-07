@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file onboardingCodeService.js
  * @description Centralized onboarding code generation and management for student device enrollment
  * @module utils/onboardingCodeService

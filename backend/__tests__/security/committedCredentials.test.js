@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file committedCredentials.test.js
  * @description No usable credential may live in the source. The super-admin
  *              seed script hashed (and logged) a fixed password, so anyone

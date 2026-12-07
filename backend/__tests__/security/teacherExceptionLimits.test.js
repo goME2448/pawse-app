@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file teacherExceptionLimits.test.js
  * @description A teacher's exception (lifting a student's phone restrictions)
  *              must not outlast the school's maximum exception length. Both

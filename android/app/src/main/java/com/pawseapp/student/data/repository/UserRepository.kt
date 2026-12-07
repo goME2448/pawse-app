@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file UserRepository.kt
  * @description Business logic for fetching and caching the authenticated user's profile
  * @module student/data/repository

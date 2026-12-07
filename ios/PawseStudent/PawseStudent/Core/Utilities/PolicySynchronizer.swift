@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PolicySynchronizer.swift
  * @description Orchestrates policy synchronization between the backend API and local
  *              policy enforcement via PolicyEngine.

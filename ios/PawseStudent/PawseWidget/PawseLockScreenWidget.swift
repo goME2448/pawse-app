@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseLockScreenWidget.swift
  * @description Lock screen widgets (circular, rectangular, inline) showing
  *              period status and countdown on the iOS lock screen.

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file adminPeriodRoutes.js
  * @description Admin period management endpoints - bell schedule configuration
  * @route /api/admin/periods

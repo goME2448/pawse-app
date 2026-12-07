@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ExceptionPickerModal.jsx
  * @description Modal for creating exceptions with reason templates and duration options
  * @module portal/components/teacher/ExceptionPickerModal

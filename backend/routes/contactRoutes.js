@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file contactRoutes.js
  * @description Public API routes for website contact form submissions
  * @module routes/contactRoutes

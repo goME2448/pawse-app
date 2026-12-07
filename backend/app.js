@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file app.js
  * @description Express application setup - middleware, CORS, and route registration (no DB or server listen)
  * @module app

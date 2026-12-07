@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TeacherNotification.js
  * @description Teacher notification model for compliance alerts and student violations.
  *              Tracks unread notifications with 7-day auto-cleanup after being read.

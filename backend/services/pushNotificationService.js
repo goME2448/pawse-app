@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file pushNotificationService.js
  * @description Platform-aware push notification service for iOS (APNs) and Android (FCM) student devices
  * @module services/pushNotificationService

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file ComplianceCheckView.swift
  * @description Displays compliance issues (Screen Time, restrictions) and
  *              guides user to fix them before returning to dashboard.

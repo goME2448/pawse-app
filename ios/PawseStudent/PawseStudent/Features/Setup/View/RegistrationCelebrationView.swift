@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file RegistrationCelebrationView.swift
  * @description Success screen shown after student identity verification.
  *              Displays personalized welcome message before permission flow.

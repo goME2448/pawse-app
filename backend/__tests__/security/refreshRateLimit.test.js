@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file refreshRateLimit.test.js
  * @description The token-refresh endpoints must survive a whole school NATed
  *              behind one egress IP. The shared strictAuthLimiter (30 req /

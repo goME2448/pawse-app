@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file lockedOutAccounts.test.js
  * @description A suspended or deactivated account must be locked out of every
  *              way in: password login, an access token it already holds, a

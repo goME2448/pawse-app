@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TokenRotationLiveBackendTest.kt
  * @description Drives the real client stack against a real backend, which
  *              rotates refresh tokens on every use.

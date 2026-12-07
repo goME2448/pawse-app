@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file shortLivedStudentToken.test.js
  * @description Runs the whole suite with a 1-second STUDENT_ACCESS_TOKEN_TTL and
  *              walks the sequence the iOS notification-service extension performs

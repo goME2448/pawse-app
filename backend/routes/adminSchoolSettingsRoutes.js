@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file adminSchoolSettingsRoutes.js
  * @description Admin school settings endpoints - timezone, hours, emergency overrides
  * @route /api/admin/school-settings

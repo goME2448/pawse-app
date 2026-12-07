@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file api.js
  * @description Axios HTTP client with automatic JWT token management and refresh logic
  * @module portal/services/api

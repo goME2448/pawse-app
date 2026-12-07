@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Constants.kt
  * @description App-wide constant values for preferences keys, notifications, networking, and QR codes
  * @module student/util

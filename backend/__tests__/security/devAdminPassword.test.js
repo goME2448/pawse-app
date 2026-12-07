@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file devAdminPassword.test.js
  * @description The developer tools that bootstrap a local admin (the EdLink
  *              sandbox sync script and POST /api/dev/seed-edlink) fell back to

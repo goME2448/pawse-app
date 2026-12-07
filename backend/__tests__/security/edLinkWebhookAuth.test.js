@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file edLinkWebhookAuth.test.js
  * @description Verifies the EdLink webhook endpoint authenticates callers via
  *              HMAC signature and fails closed when unconfigured.

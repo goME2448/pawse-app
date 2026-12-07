@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseApplication.kt
  * @description Hilt-enabled Application class that serves as the Dagger component root and initializes WorkManager watchdog
  * @module student

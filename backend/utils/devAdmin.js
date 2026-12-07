@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file devAdmin.js
  * @description Reads the local development admin's credentials from the
  *              environment, for the EdLink sandbox sync script and the dev

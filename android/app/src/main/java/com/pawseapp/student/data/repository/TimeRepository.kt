@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TimeRepository.kt
  * @description Trusted time service that syncs with server time to prevent clock manipulation bypass
  * @module student/data/repository

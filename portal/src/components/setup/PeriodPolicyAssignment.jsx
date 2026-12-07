@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PeriodPolicyAssignment.jsx
  * @description Two-panel drag-drop interface for assigning policies
  *              to bell schedule periods

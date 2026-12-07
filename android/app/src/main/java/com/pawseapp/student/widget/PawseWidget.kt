@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseWidget.kt
  * @description Glance home screen widget with Goldie mascot, status accent bar, countdown, and emergency mode
  * @module student/widget

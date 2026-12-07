@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file BlockerActivity.kt
  * @description Full-screen overlay activity shown when a student opens a blocked app
  * @module student/ui/blocker

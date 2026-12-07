@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file complianceJobs.js
  * @description Background job for monitoring student device compliance via heartbeat pings
  * @module jobs/complianceJobs

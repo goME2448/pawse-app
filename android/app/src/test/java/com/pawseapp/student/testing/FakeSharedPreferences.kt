@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file FakeSharedPreferences.kt
  * @description In-memory [SharedPreferences] so JVM unit tests can drive the real TokenManager
  * @module student/testing

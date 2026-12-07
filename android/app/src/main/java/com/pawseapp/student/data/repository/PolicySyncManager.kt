@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PolicySyncManager.kt
  * @description Orchestrates the full sync-to-enforcement cycle: fetch policies, resolve packages, update blocklist, schedule alarms
  * @module student/data/repository

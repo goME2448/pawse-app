@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PawseLiveActivityBundle.swift
  * @description Widget bundle entry point for Live Activities.
  * @module PawseLiveActivity

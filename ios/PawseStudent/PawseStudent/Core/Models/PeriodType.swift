@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file PeriodType.swift
  * @description Enumeration of all possible period types in a school schedule.
  * @module Core/Models

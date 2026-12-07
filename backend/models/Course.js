@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file Course.js
  * @description Course template model - defines WHAT is taught (EdLink-synced or manual)
  *

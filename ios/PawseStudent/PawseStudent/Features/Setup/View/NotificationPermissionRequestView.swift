@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file NotificationPermissionRequestView.swift
  * @description View requesting notification permission with warnings about
  *              the consequences of denying (surprise app blocking).

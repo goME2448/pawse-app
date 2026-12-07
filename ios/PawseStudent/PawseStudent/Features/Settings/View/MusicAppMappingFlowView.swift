@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file MusicAppMappingFlowView.swift
  * @description Multi-step flow for adding music apps with shield verification.
  *              Similar UX to the setup mapping flow - picker, instructions, confirmation.

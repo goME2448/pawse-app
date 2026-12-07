@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file TokenAuthenticatorRotationTest.kt
  * @description Covers which refresh token [TokenAuthenticator] keeps after a 401 refresh
  * @module student/data/api

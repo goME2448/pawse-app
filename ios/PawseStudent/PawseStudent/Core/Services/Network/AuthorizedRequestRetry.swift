@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file AuthorizedRequestRetry.swift
  * @description Refresh-once-and-resend on 401 for requests that are built by
  *              hand rather than through `APIService.performRequest`.

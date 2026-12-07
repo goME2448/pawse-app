@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file OpenPawseIntent.swift
  * @description AppIntent that opens the Pawse app when the Control Center widget is tapped.
  * @module PawseWidget

@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file announcementTargets.test.js
  * @description An announcement may reach only the sender's own school. Class
  *              targets were checked for teachers but not admins, so an admin

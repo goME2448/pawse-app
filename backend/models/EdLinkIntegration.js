@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file EdLinkIntegration.js
  * @description EdLink OAuth integration metadata - tracks connection status, sync configuration,
  *              and statistics for SIS data synchronization. OAuth tokens are automatically

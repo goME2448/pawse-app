@@ -1,8 +1,6 @@
 /**
  * Pawse - K-12 Smartphone Management System
  *
- * Copyright (c) 2025-2026 Jackson Thorn
- *
  * @file announcementRoutes.js
  * @description Routes for teacher and admin announcements to students.
  * @module routes/announcementRoutes

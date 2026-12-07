@@ -1,7 +1,6 @@
 #!/bin/sh
 #
 # Pawse - K-12 Smartphone Management System
-# Copyright (c) 2025-2026 Jackson Thorn
 #
 # Compiles PawseNotificationService's shipping networking source for macOS
 # together with the harness in main.swift, then runs it.
