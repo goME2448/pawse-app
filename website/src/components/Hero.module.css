@@ -1,0 +1,38 @@
+/**
+ * Pawse - K-12 Smartphone Management System
+ *
+ * Copyright (c) 2025-2026 Jackson Thorn
+ *
+ * @file Hero.module.css
+ * @description Hero section responsive styles
+ */
+
+.scrollSubtitle {
+  position: absolute;
+  bottom: 48px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+@media (min-width: 768px) {
+  .scrollSubtitle {
+    bottom: 80px;
+  }
+}
+
+.scrollIndicator {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+@media (min-width: 768px) {
+  .scrollIndicator {
+    bottom: 32px;
+  }
+}

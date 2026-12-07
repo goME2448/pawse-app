@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  Pawse (PawseStudent) — App Store privacy manifest.
+
+	  Scope: main application target. Declarations below are derived from an
+	  audit of the target's actual source (see docs/ios/PRIVACY_MANIFEST.md).
+
+	  NSPrivacyCollectedDataTypes is intentionally NOT declared here: Pawse
+	  does collect data (e.g. device info, coarse location for on-campus
+	  detection, student name), but the exact privacy-taxonomy classification
+	  is a product/legal decision that must match the App Store Connect
+	  privacy nutrition label. It is flagged for completion before submission
+	  rather than asserted here — see docs/ios/PRIVACY_MANIFEST.md.
+	-->
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyTrackingDomains</key>
+	<array/>
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<!--
+			  UserDefaults is accessed throughout the app: both the app's own
+			  standard defaults (CA92.1) and the shared App Group suite
+			  "group.com.LockInApp.DeviceActivityMonitor" (1C8F.1), used to
+			  exchange policy/state with the DeviceActivity, Shield, Widget,
+			  Live Activity and Notification Service extensions.
+			-->
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>CA92.1</string>
+				<string>1C8F.1</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

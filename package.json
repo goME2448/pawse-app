@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "cd backend && npm test",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}

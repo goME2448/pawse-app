@@ -1,0 +1,36 @@
+@media (max-width: 767px) {
+    .filterRow,
+    .panelRow {
+        flex-direction: column !important;
+    }
+
+    .filterRow > div,
+    .panelRow > div {
+        max-width: 100% !important;
+        flex: none !important;
+        width: 100% !important;
+    }
+
+    .panelCard {
+        height: auto !important;
+        max-height: 400px !important;
+    }
+
+    /* Fix Collapse panel headers — let name wrap naturally, tags flow below */
+    .panelCard :global(.ant-collapse-header-text) {
+        min-width: 0 !important;
+    }
+
+    .panelCard :global(.ant-collapse-header-text .ant-space) {
+        flex-wrap: wrap !important;
+        gap: 4px !important;
+    }
+
+    .panelCard :global(.ant-collapse-header-text .ant-space .ant-typography) {
+        word-break: break-word !important;
+    }
+
+    .panelCard :global(.ant-card-body) {
+        padding: 8px !important;
+    }
+}

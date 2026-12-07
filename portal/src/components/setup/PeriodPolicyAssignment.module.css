@@ -1,0 +1,49 @@
+@media (max-width: 767px) {
+    .panelRow {
+        flex-direction: column !important;
+    }
+
+    .panelRow > div {
+        max-width: 100% !important;
+        flex: none !important;
+        width: 100% !important;
+    }
+
+    .panelCard {
+        height: auto !important;
+        max-height: 400px !important;
+    }
+
+    .panelCard :global(.ant-card-body) {
+        padding: 8px !important;
+    }
+
+    /* Policy cards: let content wrap naturally */
+    .policyContent {
+        padding: 10px 12px !important;
+    }
+
+    .policyHeader {
+        flex-wrap: wrap !important;
+        gap: 6px !important;
+    }
+
+    .policyActions {
+        flex-wrap: wrap !important;
+        gap: 4px !important;
+    }
+
+    /* Card headers: let title and extra wrap */
+    .panelCard :global(.ant-card-head-title) {
+        overflow: visible !important;
+    }
+
+    .panelCard :global(.ant-card-head-wrapper) {
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    .panelCard :global(.ant-card-extra) {
+        margin-inline-start: 0 !important;
+    }
+}

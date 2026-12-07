@@ -1,0 +1,34 @@
+@media (max-width: 767px) {
+    .statsRow :global(.ant-card) {
+        height: 100%;
+    }
+
+    .filtersGrid {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .filterSelects {
+        display: flex;
+        gap: 8px;
+    }
+}
+
+@media (min-width: 768px) {
+    .filtersGrid {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .filtersGrid > :first-child {
+        max-width: 300px;
+    }
+
+    .filterSelects {
+        display: flex;
+        gap: 8px;
+        max-width: 400px;
+    }
+}

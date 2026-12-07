@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [{
+      "appID": "TEAMID.com.PawseApp.student",
+      "paths": ["/onboard", "/onboard/*"]
+    }]
+  },
+  "webcredentials": {
+    "apps": ["TEAMID.com.PawseApp.student"]
+  }
+}

@@ -1,0 +1,86 @@
+/**
+ * Pawse - K-12 Smartphone Management System
+ *
+ * Copyright (c) 2025-2026 Jackson Thorn
+ *
+ * @file HowItWorks.module.css
+ * @description HowItWorks section responsive styles
+ */
+
+.sectionContainer {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+@media (min-width: 768px) {
+  .sectionContainer {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}
+
+.headerContainer {
+  margin-top: 0;
+  margin-bottom: 32px;
+}
+
+@media (min-width: 768px) {
+  .headerContainer {
+    margin-bottom: 100px;
+  }
+}
+
+.stepCard {
+  padding: 16px 20px;
+}
+
+@media (min-width: 640px) {
+  .stepCard {
+    padding: 28px 36px;
+  }
+}
+
+@media (min-width: 768px) {
+  .stepCard {
+    padding: 36px 44px;
+  }
+}
+
+.cardTitle {
+  margin-bottom: 10px;
+}
+
+@media (min-width: 768px) {
+  .cardTitle {
+    margin-bottom: 16px;
+  }
+}
+
+.scrollSubtitle {
+  position: absolute;
+  bottom: 48px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+@media (min-width: 768px) {
+  .scrollSubtitle {
+    bottom: 80px;
+  }
+}
+
+.scrollIndicator {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .scrollIndicator {
+    bottom: 32px;
+  }
+}

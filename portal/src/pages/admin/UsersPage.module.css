@@ -1,0 +1,16 @@
+@media (max-width: 767px) {
+    .statsRow {
+        display: flex !important;
+        flex-wrap: wrap !important;
+    }
+
+    .statsRow > div {
+        max-width: 50% !important;
+        flex: 0 0 50% !important;
+        width: 50% !important;
+    }
+
+    .statsRow :global(.ant-card) {
+        height: 100%;
+    }
+}

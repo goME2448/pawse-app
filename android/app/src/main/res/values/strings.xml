@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pawse</string>
+    <string name="accessibility_service_description">Pawse monitors app switches during class periods to enforce your school\'s device policy. It does not read or collect any personal content.</string>
+</resources>

@@ -1,0 +1,99 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+build/
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Android/IntelliJ
+*.iml
+.idea/
+.gradle/
+local.properties
+build/
+captures/
+.externalNativeBuild
+.cxx
+*.apk
+*.ap_
+*.aab
+
+# Node.js
+node_modules
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# Environment variables (templates stay tracked)
+.env
+.env.*
+!.env.example
+
+# Project-specific
+# Add any files/folders specific to your project that shouldn't be committed
+assets/
+backend/private/
+*.csv
+
+# Credentials and sensitive information
+#
+# Secrets are not meant to live in this tree at all: the backend reads them from
+# ~/.config/pawse/ (see backend/.env.example). These patterns are a backstop for
+# the case where one lands here by accident, not the primary control.
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+credentials.json
+GoogleService-Info.plist
+google-services.json
+# Firebase service-account keys, whatever the project is called
+*-firebase-adminsdk-*.json
+serviceAccountKey.json
+
+# Build output and caches
+dist/
+.vite/
+
+# Whole-repo dumps made for code-analysis tools
+repomix-output.xml
+*_codebase.xml

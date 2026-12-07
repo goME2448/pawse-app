@@ -1,0 +1,85 @@
+/**
+ * Pawse - K-12 Smartphone Management System
+ *
+ * Copyright (c) 2025-2026 Jackson Thorn
+ *
+ * @file TwoProblems.module.css
+ * @description TwoProblems section responsive styles
+ */
+
+.sectionContainer {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+@media (min-width: 768px) {
+  .sectionContainer {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}
+
+.problemCard {
+  padding: 16px 20px;
+}
+
+@media (min-width: 640px) {
+  .problemCard {
+    padding: 32px 36px;
+  }
+}
+
+@media (min-width: 768px) {
+  .problemCard {
+    padding: 40px 44px;
+  }
+}
+
+.cardTitle {
+  margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+  .cardTitle {
+    margin-bottom: 36px;
+  }
+}
+
+.listItem {
+  margin-bottom: 10px;
+}
+
+@media (min-width: 768px) {
+  .listItem {
+    margin-bottom: 18px;
+  }
+}
+
+.scrollSubtitle {
+  position: absolute;
+  bottom: 48px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+@media (min-width: 768px) {
+  .scrollSubtitle {
+    bottom: 80px;
+  }
+}
+
+.scrollIndicator {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .scrollIndicator {
+    bottom: 32px;
+  }
+}

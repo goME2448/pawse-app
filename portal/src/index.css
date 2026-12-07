@@ -1,0 +1,14 @@
+/**
+ * Pawse - K-12 Smartphone Management System
+ *
+ * Copyright (c) 2025-2026 Jackson Thorn
+ *
+ * @file index.css
+ * @description Global styles - ensures full-height layout for React app
+ */
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}

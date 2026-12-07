@@ -1,0 +1,98 @@
+/**
+ * Pawse - K-12 Smartphone Management System
+ *
+ * Copyright (c) 2025-2026 Jackson Thorn
+ *
+ * @file FinalCTA.module.css
+ * @description FinalCTA section responsive styles
+ */
+
+.sectionContainer {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+@media (min-width: 768px) {
+  .sectionContainer {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}
+
+.headerContainer {
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+  .headerContainer {
+    margin-top: 40px;
+    margin-bottom: 100px;
+  }
+}
+
+.resourceCard {
+  padding: 24px 28px;
+}
+
+@media (min-width: 640px) {
+  .resourceCard {
+    padding: 32px 36px;
+  }
+}
+
+@media (min-width: 768px) {
+  .resourceCard {
+    padding: 40px 44px;
+  }
+}
+
+.cardTitle {
+  margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+  .cardTitle {
+    margin-bottom: 20px;
+  }
+}
+
+.cardDescription {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .cardDescription {
+    margin-bottom: 24px;
+  }
+}
+
+.listItem {
+  margin-bottom: 8px;
+}
+
+@media (min-width: 768px) {
+  .listItem {
+    margin-bottom: 12px;
+  }
+}
+
+.resourcesContainer {
+  margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+  .resourcesContainer {
+    margin-bottom: 60px;
+  }
+}
+
+.demoButton {
+  padding: 16px 48px;
+}
+
+@media (min-width: 768px) {
+  .demoButton {
+    padding: 20px 80px;
+  }
+}

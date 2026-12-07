@@ -1,0 +1,1632 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E62A0B312DDBD2F500C9D889 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6C913362DA6E4EB0024CACC /* ManagedSettings.framework */; };
+		E62A0B322DDBD2FA00C9D889 /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6C913312DA6D75F0024CACC /* FamilyControls.framework */; };
+		E6892B702DDFC16C0007AFF2 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6892B6F2DDFC16C0007AFF2 /* DeviceActivity.framework */; };
+		E6892B782DDFC16C0007AFF2 /* PawseMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E6892B6E2DDFC16C0007AFF2 /* PawseMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E6892B8C2DE257E80007AFF2 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6C913362DA6E4EB0024CACC /* ManagedSettings.framework */; };
+		E6892B8E2DE257E80007AFF2 /* ManagedSettingsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6892B8D2DE257E80007AFF2 /* ManagedSettingsUI.framework */; };
+		E6892B962DE257E80007AFF2 /* PawseShieldConfig.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E6892B8B2DE257E80007AFF2 /* PawseShieldConfig.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E6A0F5322DD282540053FF00 /* KeychainSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E6A0F5312DD282540053FF00 /* KeychainSwift */; };
+		E6AE76792F1085C000CA3AAD /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6AE76782F1085C000CA3AAD /* WidgetKit.framework */; };
+		E6AE767B2F1085C000CA3AAD /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6AE767A2F1085C000CA3AAD /* SwiftUI.framework */; };
+		E6AE768C2F1085C100CA3AAD /* PawseLiveActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E6AE76772F1085C000CA3AAD /* PawseLiveActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E6C190782F50EE4B003E5900 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6AE76782F1085C000CA3AAD /* WidgetKit.framework */; };
+		E6C190792F50EE4B003E5900 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6AE767A2F1085C000CA3AAD /* SwiftUI.framework */; };
+		E6C1908A2F50EE4C003E5900 /* PawseWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E6C190772F50EE4B003E5900 /* PawseWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E6DAEFC32F72FC2200E91928 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E66759732F72DD8D00F6AE88 /* NetworkExtension.framework */; };
+		E6DAEFDB2F7DE31E00E91928 /* PawseNotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E6DAEFD42F7DE31E00E91928 /* PawseNotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E6F01B252DE7A529005F0562 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E6C913362DA6E4EB0024CACC /* ManagedSettings.framework */; };
+		E6F01B2D2DE7A529005F0562 /* PawseShieldAction.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E6F01B242DE7A529005F0562 /* PawseShieldAction.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E63EBADB2DA046FC00560AA4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E63EBAC22DA046FA00560AA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E63EBAC92DA046FA00560AA4;
+			remoteInfo = PawseStudent;
+		};
+		E63EBAE52DA046FD00560AA4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E63EBAC22DA046FA00560AA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E63EBAC92DA046FA00560AA4;
+			remoteInfo = PawseStudent;
+		};
+		E6892B762DDFC16C0007AFF2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E63EBAC22DA046FA00560AA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6892B6D2DDFC16C0007AFF2;
+			remoteInfo = PawseMonitor;
+		};
+		E6892B942DE257E80007AFF2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E63EBAC22DA046FA00560AA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6892B8A2DE257E80007AFF2;
+			remoteInfo = PawseShieldConfig;
+		};
+		E6AE768A2F1085C100CA3AAD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E63EBAC22DA046FA00560AA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6AE76762F1085C000CA3AAD;
+			remoteInfo = PawseLiveActivityExtension;
+		};
+		E6C190882F50EE4C003E5900 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E63EBAC22DA046FA00560AA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6C190762F50EE4B003E5900;
+			remoteInfo = PawseWidgetExtension;
+		};
+		E6DAEFD92F7DE31E00E91928 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E63EBAC22DA046FA00560AA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6DAEFD32F7DE31E00E91928;
+			remoteInfo = PawseNotificationService;
+		};
+		E6F01B2B2DE7A529005F0562 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E63EBAC22DA046FA00560AA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6F01B232DE7A529005F0562;
+			remoteInfo = PawseShieldAction;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E6892B792DDFC16C0007AFF2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E6DAEFDB2F7DE31E00E91928 /* PawseNotificationService.appex in Embed Foundation Extensions */,
+				E6F01B2D2DE7A529005F0562 /* PawseShieldAction.appex in Embed Foundation Extensions */,
+				E6AE768C2F1085C100CA3AAD /* PawseLiveActivityExtension.appex in Embed Foundation Extensions */,
+				E6C1908A2F50EE4C003E5900 /* PawseWidgetExtension.appex in Embed Foundation Extensions */,
+				E6892B782DDFC16C0007AFF2 /* PawseMonitor.appex in Embed Foundation Extensions */,
+				E6892B962DE257E80007AFF2 /* PawseShieldConfig.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		E63EBACA2DA046FA00560AA4 /* PawseStudent.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PawseStudent.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E63EBADA2DA046FC00560AA4 /* PawseStudentTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PawseStudentTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E63EBAE42DA046FD00560AA4 /* PawseStudentUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PawseStudentUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E66759732F72DD8D00F6AE88 /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
+		E6892B6E2DDFC16C0007AFF2 /* PawseMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PawseMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6892B6F2DDFC16C0007AFF2 /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		E6892B8B2DE257E80007AFF2 /* PawseShieldConfig.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PawseShieldConfig.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6892B8D2DE257E80007AFF2 /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
+		E6AE76772F1085C000CA3AAD /* PawseLiveActivityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PawseLiveActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6AE76782F1085C000CA3AAD /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		E6AE767A2F1085C000CA3AAD /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		E6C190772F50EE4B003E5900 /* PawseWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PawseWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6C913312DA6D75F0024CACC /* FamilyControls.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FamilyControls.framework; path = System/Library/Frameworks/FamilyControls.framework; sourceTree = SDKROOT; };
+		E6C913362DA6E4EB0024CACC /* ManagedSettings.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettings.framework; path = System/Library/Frameworks/ManagedSettings.framework; sourceTree = SDKROOT; };
+		E6DAEFD42F7DE31E00E91928 /* PawseNotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PawseNotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6F01B242DE7A529005F0562 /* PawseShieldAction.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PawseShieldAction.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E6892B7D2DDFC16C0007AFF2 /* Exceptions for "PawseMonitor" folder in "PawseMonitor" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E6892B6D2DDFC16C0007AFF2 /* PawseMonitor */;
+		};
+		E6892B9A2DE257E80007AFF2 /* Exceptions for "PawseShieldConfig" folder in "PawseShieldConfig" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E6892B8A2DE257E80007AFF2 /* PawseShieldConfig */;
+		};
+		E6892B9E2DE25F600007AFF2 /* Exceptions for "PawseStudent" folder in "PawseShieldConfig" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/Assets.xcassets,
+			);
+			target = E6892B8A2DE257E80007AFF2 /* PawseShieldConfig */;
+		};
+		E6A0F53A2DD40D5F0053FF00 /* Exceptions for "PawseStudent" folder in "PawseStudent" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E63EBAC92DA046FA00560AA4 /* PawseStudent */;
+		};
+		E6AE76902F1085C200CA3AAD /* Exceptions for "PawseLiveActivity" folder in "PawseLiveActivityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E6AE76762F1085C000CA3AAD /* PawseLiveActivityExtension */;
+		};
+		E6C1908E2F50EE4C003E5900 /* Exceptions for "PawseWidget" folder in "PawseWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E6C190762F50EE4B003E5900 /* PawseWidgetExtension */;
+		};
+		E6DAEFDF2F7DE31E00E91928 /* Exceptions for "PawseNotificationService" folder in "PawseNotificationService" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E6DAEFD32F7DE31E00E91928 /* PawseNotificationService */;
+		};
+		E6F01B312DE7A529005F0562 /* Exceptions for "PawseShieldAction" folder in "PawseShieldAction" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E6F01B232DE7A529005F0562 /* PawseShieldAction */;
+		};
+		E6F49C072DEA197C006C52EF /* Exceptions for "PawseStudent" folder in "PawseShieldAction" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/Assets.xcassets,
+			);
+			target = E6F01B232DE7A529005F0562 /* PawseShieldAction */;
+		};
+		E6F49C0D2DEA3B14006C52EF /* Exceptions for "PawseStudent" folder in "PawseMonitor" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/Assets.xcassets,
+			);
+			target = E6892B6D2DDFC16C0007AFF2 /* PawseMonitor */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E63EBACC2DA046FA00560AA4 /* PawseStudent */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E6A0F53A2DD40D5F0053FF00 /* Exceptions for "PawseStudent" folder in "PawseStudent" target */,
+				E6F49C0D2DEA3B14006C52EF /* Exceptions for "PawseStudent" folder in "PawseMonitor" target */,
+				E6892B9E2DE25F600007AFF2 /* Exceptions for "PawseStudent" folder in "PawseShieldConfig" target */,
+				E6F49C072DEA197C006C52EF /* Exceptions for "PawseStudent" folder in "PawseShieldAction" target */,
+			);
+			path = PawseStudent;
+			sourceTree = "<group>";
+		};
+		E63EBADD2DA046FC00560AA4 /* PawseStudentTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PawseStudentTests;
+			sourceTree = "<group>";
+		};
+		E63EBAE72DA046FD00560AA4 /* PawseStudentUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PawseStudentUITests;
+			sourceTree = "<group>";
+		};
+		E6892B712DDFC16C0007AFF2 /* PawseMonitor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E6892B7D2DDFC16C0007AFF2 /* Exceptions for "PawseMonitor" folder in "PawseMonitor" target */,
+			);
+			path = PawseMonitor;
+			sourceTree = "<group>";
+		};
+		E6892B8F2DE257E80007AFF2 /* PawseShieldConfig */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E6892B9A2DE257E80007AFF2 /* Exceptions for "PawseShieldConfig" folder in "PawseShieldConfig" target */,
+			);
+			path = PawseShieldConfig;
+			sourceTree = "<group>";
+		};
+		E6AE767C2F1085C000CA3AAD /* PawseLiveActivity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E6AE76902F1085C200CA3AAD /* Exceptions for "PawseLiveActivity" folder in "PawseLiveActivityExtension" target */,
+			);
+			path = PawseLiveActivity;
+			sourceTree = "<group>";
+		};
+		E6C1907A2F50EE4B003E5900 /* PawseWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E6C1908E2F50EE4C003E5900 /* Exceptions for "PawseWidget" folder in "PawseWidgetExtension" target */,
+			);
+			path = PawseWidget;
+			sourceTree = "<group>";
+		};
+		E6DAEFD52F7DE31E00E91928 /* PawseNotificationService */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E6DAEFDF2F7DE31E00E91928 /* Exceptions for "PawseNotificationService" folder in "PawseNotificationService" target */,
+			);
+			path = PawseNotificationService;
+			sourceTree = "<group>";
+		};
+		E6F01B262DE7A529005F0562 /* PawseShieldAction */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E6F01B312DE7A529005F0562 /* Exceptions for "PawseShieldAction" folder in "PawseShieldAction" target */,
+			);
+			path = PawseShieldAction;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E63EBAC72DA046FA00560AA4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6A0F5322DD282540053FF00 /* KeychainSwift in Frameworks */,
+				E6DAEFC32F72FC2200E91928 /* NetworkExtension.framework in Frameworks */,
+				E62A0B322DDBD2FA00C9D889 /* FamilyControls.framework in Frameworks */,
+				E62A0B312DDBD2F500C9D889 /* ManagedSettings.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E63EBAD72DA046FC00560AA4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E63EBAE12DA046FD00560AA4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6892B6B2DDFC16C0007AFF2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6892B702DDFC16C0007AFF2 /* DeviceActivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6892B882DE257E80007AFF2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6892B8C2DE257E80007AFF2 /* ManagedSettings.framework in Frameworks */,
+				E6892B8E2DE257E80007AFF2 /* ManagedSettingsUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6AE76742F1085C000CA3AAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6AE767B2F1085C000CA3AAD /* SwiftUI.framework in Frameworks */,
+				E6AE76792F1085C000CA3AAD /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6C190742F50EE4B003E5900 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6C190792F50EE4B003E5900 /* SwiftUI.framework in Frameworks */,
+				E6C190782F50EE4B003E5900 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6DAEFD12F7DE31E00E91928 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6F01B212DE7A529005F0562 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6F01B252DE7A529005F0562 /* ManagedSettings.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E63EBAC12DA046FA00560AA4 = {
+			isa = PBXGroup;
+			children = (
+				E63EBACC2DA046FA00560AA4 /* PawseStudent */,
+				E63EBADD2DA046FC00560AA4 /* PawseStudentTests */,
+				E63EBAE72DA046FD00560AA4 /* PawseStudentUITests */,
+				E6892B712DDFC16C0007AFF2 /* PawseMonitor */,
+				E6892B8F2DE257E80007AFF2 /* PawseShieldConfig */,
+				E6F01B262DE7A529005F0562 /* PawseShieldAction */,
+				E6AE767C2F1085C000CA3AAD /* PawseLiveActivity */,
+				E6C1907A2F50EE4B003E5900 /* PawseWidget */,
+				E6DAEFD52F7DE31E00E91928 /* PawseNotificationService */,
+				E6C913302DA6D75E0024CACC /* Frameworks */,
+				E63EBACB2DA046FA00560AA4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E63EBACB2DA046FA00560AA4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E63EBACA2DA046FA00560AA4 /* PawseStudent.app */,
+				E63EBADA2DA046FC00560AA4 /* PawseStudentTests.xctest */,
+				E63EBAE42DA046FD00560AA4 /* PawseStudentUITests.xctest */,
+				E6892B6E2DDFC16C0007AFF2 /* PawseMonitor.appex */,
+				E6892B8B2DE257E80007AFF2 /* PawseShieldConfig.appex */,
+				E6F01B242DE7A529005F0562 /* PawseShieldAction.appex */,
+				E6AE76772F1085C000CA3AAD /* PawseLiveActivityExtension.appex */,
+				E6C190772F50EE4B003E5900 /* PawseWidgetExtension.appex */,
+				E6DAEFD42F7DE31E00E91928 /* PawseNotificationService.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E6C913302DA6D75E0024CACC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E6C913362DA6E4EB0024CACC /* ManagedSettings.framework */,
+				E6C913312DA6D75F0024CACC /* FamilyControls.framework */,
+				E6892B6F2DDFC16C0007AFF2 /* DeviceActivity.framework */,
+				E6892B8D2DE257E80007AFF2 /* ManagedSettingsUI.framework */,
+				E6AE76782F1085C000CA3AAD /* WidgetKit.framework */,
+				E6AE767A2F1085C000CA3AAD /* SwiftUI.framework */,
+				E66759732F72DD8D00F6AE88 /* NetworkExtension.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E63EBAC92DA046FA00560AA4 /* PawseStudent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E63EBAEE2DA046FD00560AA4 /* Build configuration list for PBXNativeTarget "PawseStudent" */;
+			buildPhases = (
+				E63EBAC62DA046FA00560AA4 /* Sources */,
+				E63EBAC72DA046FA00560AA4 /* Frameworks */,
+				E63EBAC82DA046FA00560AA4 /* Resources */,
+				E6892B792DDFC16C0007AFF2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E6892B772DDFC16C0007AFF2 /* PBXTargetDependency */,
+				E6892B952DE257E80007AFF2 /* PBXTargetDependency */,
+				E6F01B2C2DE7A529005F0562 /* PBXTargetDependency */,
+				E6AE768B2F1085C100CA3AAD /* PBXTargetDependency */,
+				E6C190892F50EE4C003E5900 /* PBXTargetDependency */,
+				E6DAEFDA2F7DE31E00E91928 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E63EBACC2DA046FA00560AA4 /* PawseStudent */,
+			);
+			name = PawseStudent;
+			packageProductDependencies = (
+				E6A0F5312DD282540053FF00 /* KeychainSwift */,
+			);
+			productName = PawseStudent;
+			productReference = E63EBACA2DA046FA00560AA4 /* PawseStudent.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E63EBAD92DA046FC00560AA4 /* PawseStudentTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E63EBAF12DA046FD00560AA4 /* Build configuration list for PBXNativeTarget "PawseStudentTests" */;
+			buildPhases = (
+				E63EBAD62DA046FC00560AA4 /* Sources */,
+				E63EBAD72DA046FC00560AA4 /* Frameworks */,
+				E63EBAD82DA046FC00560AA4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E63EBADC2DA046FC00560AA4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E63EBADD2DA046FC00560AA4 /* PawseStudentTests */,
+			);
+			name = PawseStudentTests;
+			packageProductDependencies = (
+			);
+			productName = PawseStudentTests;
+			productReference = E63EBADA2DA046FC00560AA4 /* PawseStudentTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E63EBAE32DA046FD00560AA4 /* PawseStudentUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E63EBAF42DA046FD00560AA4 /* Build configuration list for PBXNativeTarget "PawseStudentUITests" */;
+			buildPhases = (
+				E63EBAE02DA046FD00560AA4 /* Sources */,
+				E63EBAE12DA046FD00560AA4 /* Frameworks */,
+				E63EBAE22DA046FD00560AA4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E63EBAE62DA046FD00560AA4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E63EBAE72DA046FD00560AA4 /* PawseStudentUITests */,
+			);
+			name = PawseStudentUITests;
+			packageProductDependencies = (
+			);
+			productName = PawseStudentUITests;
+			productReference = E63EBAE42DA046FD00560AA4 /* PawseStudentUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E6892B6D2DDFC16C0007AFF2 /* PawseMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E6892B7C2DDFC16C0007AFF2 /* Build configuration list for PBXNativeTarget "PawseMonitor" */;
+			buildPhases = (
+				E6892B6A2DDFC16C0007AFF2 /* Sources */,
+				E6892B6B2DDFC16C0007AFF2 /* Frameworks */,
+				E6892B6C2DDFC16C0007AFF2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E6892B712DDFC16C0007AFF2 /* PawseMonitor */,
+			);
+			name = PawseMonitor;
+			packageProductDependencies = (
+			);
+			productName = PawseMonitor;
+			productReference = E6892B6E2DDFC16C0007AFF2 /* PawseMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E6892B8A2DE257E80007AFF2 /* PawseShieldConfig */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E6892B972DE257E80007AFF2 /* Build configuration list for PBXNativeTarget "PawseShieldConfig" */;
+			buildPhases = (
+				E6892B872DE257E80007AFF2 /* Sources */,
+				E6892B882DE257E80007AFF2 /* Frameworks */,
+				E6892B892DE257E80007AFF2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E6892B8F2DE257E80007AFF2 /* PawseShieldConfig */,
+			);
+			name = PawseShieldConfig;
+			packageProductDependencies = (
+			);
+			productName = PawseShieldConfig;
+			productReference = E6892B8B2DE257E80007AFF2 /* PawseShieldConfig.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E6AE76762F1085C000CA3AAD /* PawseLiveActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E6AE768D2F1085C100CA3AAD /* Build configuration list for PBXNativeTarget "PawseLiveActivityExtension" */;
+			buildPhases = (
+				E6AE76732F1085C000CA3AAD /* Sources */,
+				E6AE76742F1085C000CA3AAD /* Frameworks */,
+				E6AE76752F1085C000CA3AAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E6AE767C2F1085C000CA3AAD /* PawseLiveActivity */,
+			);
+			name = PawseLiveActivityExtension;
+			packageProductDependencies = (
+			);
+			productName = PawseLiveActivityExtension;
+			productReference = E6AE76772F1085C000CA3AAD /* PawseLiveActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E6C190762F50EE4B003E5900 /* PawseWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E6C1908B2F50EE4C003E5900 /* Build configuration list for PBXNativeTarget "PawseWidgetExtension" */;
+			buildPhases = (
+				E6C190732F50EE4B003E5900 /* Sources */,
+				E6C190742F50EE4B003E5900 /* Frameworks */,
+				E6C190752F50EE4B003E5900 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E6C1907A2F50EE4B003E5900 /* PawseWidget */,
+			);
+			name = PawseWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = PawseWidgetExtension;
+			productReference = E6C190772F50EE4B003E5900 /* PawseWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E6DAEFD32F7DE31E00E91928 /* PawseNotificationService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E6DAEFDC2F7DE31E00E91928 /* Build configuration list for PBXNativeTarget "PawseNotificationService" */;
+			buildPhases = (
+				E6DAEFD02F7DE31E00E91928 /* Sources */,
+				E6DAEFD12F7DE31E00E91928 /* Frameworks */,
+				E6DAEFD22F7DE31E00E91928 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E6DAEFD52F7DE31E00E91928 /* PawseNotificationService */,
+			);
+			name = PawseNotificationService;
+			packageProductDependencies = (
+			);
+			productName = PawseNotificationService;
+			productReference = E6DAEFD42F7DE31E00E91928 /* PawseNotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E6F01B232DE7A529005F0562 /* PawseShieldAction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E6F01B302DE7A529005F0562 /* Build configuration list for PBXNativeTarget "PawseShieldAction" */;
+			buildPhases = (
+				E6F01B202DE7A529005F0562 /* Sources */,
+				E6F01B212DE7A529005F0562 /* Frameworks */,
+				E6F01B222DE7A529005F0562 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E6F01B262DE7A529005F0562 /* PawseShieldAction */,
+			);
+			name = PawseShieldAction;
+			packageProductDependencies = (
+			);
+			productName = PawseShieldAction;
+			productReference = E6F01B242DE7A529005F0562 /* PawseShieldAction.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E63EBAC22DA046FA00560AA4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					E63EBAC92DA046FA00560AA4 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					E63EBAD92DA046FC00560AA4 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = E63EBAC92DA046FA00560AA4;
+					};
+					E63EBAE32DA046FD00560AA4 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = E63EBAC92DA046FA00560AA4;
+					};
+					E6892B6D2DDFC16C0007AFF2 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					E6892B8A2DE257E80007AFF2 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					E6AE76762F1085C000CA3AAD = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					E6C190762F50EE4B003E5900 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					E6DAEFD32F7DE31E00E91928 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					E6F01B232DE7A529005F0562 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = E63EBAC52DA046FA00560AA4 /* Build configuration list for PBXProject "PawseStudent" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E63EBAC12DA046FA00560AA4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E6A0F5302DD282540053FF00 /* XCRemoteSwiftPackageReference "keychain-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E63EBACB2DA046FA00560AA4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E63EBAC92DA046FA00560AA4 /* PawseStudent */,
+				E6892B6D2DDFC16C0007AFF2 /* PawseMonitor */,
+				E6892B8A2DE257E80007AFF2 /* PawseShieldConfig */,
+				E6F01B232DE7A529005F0562 /* PawseShieldAction */,
+				E6AE76762F1085C000CA3AAD /* PawseLiveActivityExtension */,
+				E6C190762F50EE4B003E5900 /* PawseWidgetExtension */,
+				E6DAEFD32F7DE31E00E91928 /* PawseNotificationService */,
+				E63EBAD92DA046FC00560AA4 /* PawseStudentTests */,
+				E63EBAE32DA046FD00560AA4 /* PawseStudentUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E63EBAC82DA046FA00560AA4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E63EBAD82DA046FC00560AA4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E63EBAE22DA046FD00560AA4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6892B6C2DDFC16C0007AFF2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6892B892DE257E80007AFF2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6AE76752F1085C000CA3AAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6C190752F50EE4B003E5900 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6DAEFD22F7DE31E00E91928 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6F01B222DE7A529005F0562 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E63EBAC62DA046FA00560AA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E63EBAD62DA046FC00560AA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E63EBAE02DA046FD00560AA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6892B6A2DDFC16C0007AFF2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6892B872DE257E80007AFF2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6AE76732F1085C000CA3AAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6C190732F50EE4B003E5900 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6DAEFD02F7DE31E00E91928 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6F01B202DE7A529005F0562 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E63EBADC2DA046FC00560AA4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E63EBAC92DA046FA00560AA4 /* PawseStudent */;
+			targetProxy = E63EBADB2DA046FC00560AA4 /* PBXContainerItemProxy */;
+		};
+		E63EBAE62DA046FD00560AA4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E63EBAC92DA046FA00560AA4 /* PawseStudent */;
+			targetProxy = E63EBAE52DA046FD00560AA4 /* PBXContainerItemProxy */;
+		};
+		E6892B772DDFC16C0007AFF2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E6892B6D2DDFC16C0007AFF2 /* PawseMonitor */;
+			targetProxy = E6892B762DDFC16C0007AFF2 /* PBXContainerItemProxy */;
+		};
+		E6892B952DE257E80007AFF2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E6892B8A2DE257E80007AFF2 /* PawseShieldConfig */;
+			targetProxy = E6892B942DE257E80007AFF2 /* PBXContainerItemProxy */;
+		};
+		E6AE768B2F1085C100CA3AAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E6AE76762F1085C000CA3AAD /* PawseLiveActivityExtension */;
+			targetProxy = E6AE768A2F1085C100CA3AAD /* PBXContainerItemProxy */;
+		};
+		E6C190892F50EE4C003E5900 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E6C190762F50EE4B003E5900 /* PawseWidgetExtension */;
+			targetProxy = E6C190882F50EE4C003E5900 /* PBXContainerItemProxy */;
+		};
+		E6DAEFDA2F7DE31E00E91928 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E6DAEFD32F7DE31E00E91928 /* PawseNotificationService */;
+			targetProxy = E6DAEFD92F7DE31E00E91928 /* PBXContainerItemProxy */;
+		};
+		E6F01B2C2DE7A529005F0562 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E6F01B232DE7A529005F0562 /* PawseShieldAction */;
+			targetProxy = E6F01B2B2DE7A529005F0562 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E63EBAEC2DA046FD00560AA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E63EBAED2DA046FD00560AA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E63EBAEF2DA046FD00560AA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PawseStudent/PawseStudent.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 161;
+				DEVELOPMENT_ASSET_PATHS = "\"PawseStudent/Preview Content\"";
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseStudent/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Pawse;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Pawse needs camera access to scan your onboarding QR code from your teacher.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Pawse needs location access to automatically unlock your device when you leave school campus. Your location is NEVER stored or shared with anybody.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Pawse uses your location to verify that you are on school property. Your location is NEVER stored or shared with anybody.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E63EBAF02DA046FD00560AA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PawseStudent/PawseStudent.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 161;
+				DEVELOPMENT_ASSET_PATHS = "\"PawseStudent/Preview Content\"";
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseStudent/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Pawse;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Pawse needs camera access to scan your onboarding QR code from your teacher.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Pawse needs location access to automatically unlock your device when you leave school campus. Your location is NEVER stored or shared with anybody.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Pawse uses your location to verify that you are on school property. Your location is NEVER stored or shared with anybody.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E63EBAF22DA046FD00560AA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockIn.LockInStudentTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PawseStudent.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PawseStudent";
+			};
+			name = Debug;
+		};
+		E63EBAF32DA046FD00560AA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockIn.LockInStudentTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PawseStudent.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PawseStudent";
+			};
+			name = Release;
+		};
+		E63EBAF52DA046FD00560AA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockIn.LockInStudentUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PawseStudent;
+			};
+			name = Debug;
+		};
+		E63EBAF62DA046FD00560AA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockIn.LockInStudentUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PawseStudent;
+			};
+			name = Release;
+		};
+		E6892B7A2DDFC16C0007AFF2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PawseMonitor/PawseMonitor.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseMonitor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseMonitor;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.LockInMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E6892B7B2DDFC16C0007AFF2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PawseMonitor/PawseMonitor.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseMonitor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseMonitor;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.LockInMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E6892B982DE257E80007AFF2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PawseShieldConfig/PawseShieldConfig.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseShieldConfig/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseShieldConfig;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.LockInShieldConfig;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E6892B992DE257E80007AFF2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PawseShieldConfig/PawseShieldConfig.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseShieldConfig/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseShieldConfig;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.LockInShieldConfig;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E6AE768E2F1085C100CA3AAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = PawseLiveActivityExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.LockInLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E6AE768F2F1085C100CA3AAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = PawseLiveActivityExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.LockInLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E6C1908C2F50EE4C003E5900 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = PawseWidget/PawseWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.PawseWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E6C1908D2F50EE4C003E5900 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = PawseWidget/PawseWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.PawseWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E6DAEFDD2F7DE31E00E91928 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PawseNotificationService/PawseNotificationService.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseNotificationService/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseNotificationService;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.PawseNotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E6DAEFDE2F7DE31E00E91928 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PawseNotificationService/PawseNotificationService.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseNotificationService/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseNotificationService;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.PawseNotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E6F01B2E2DE7A529005F0562 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PawseShieldAction/PawseShieldAction.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseShieldAction/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseShieldAction;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.LockInShieldAction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E6F01B2F2DE7A529005F0562 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PawseShieldAction/PawseShieldAction.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2LATBQ3K2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PawseShieldAction/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PawseShieldAction;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.LockInApp.LockInStudent.LockInShieldAction;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E63EBAC52DA046FA00560AA4 /* Build configuration list for PBXProject "PawseStudent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E63EBAEC2DA046FD00560AA4 /* Debug */,
+				E63EBAED2DA046FD00560AA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E63EBAEE2DA046FD00560AA4 /* Build configuration list for PBXNativeTarget "PawseStudent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E63EBAEF2DA046FD00560AA4 /* Debug */,
+				E63EBAF02DA046FD00560AA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E63EBAF12DA046FD00560AA4 /* Build configuration list for PBXNativeTarget "PawseStudentTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E63EBAF22DA046FD00560AA4 /* Debug */,
+				E63EBAF32DA046FD00560AA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E63EBAF42DA046FD00560AA4 /* Build configuration list for PBXNativeTarget "PawseStudentUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E63EBAF52DA046FD00560AA4 /* Debug */,
+				E63EBAF62DA046FD00560AA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E6892B7C2DDFC16C0007AFF2 /* Build configuration list for PBXNativeTarget "PawseMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E6892B7A2DDFC16C0007AFF2 /* Debug */,
+				E6892B7B2DDFC16C0007AFF2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E6892B972DE257E80007AFF2 /* Build configuration list for PBXNativeTarget "PawseShieldConfig" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E6892B982DE257E80007AFF2 /* Debug */,
+				E6892B992DE257E80007AFF2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E6AE768D2F1085C100CA3AAD /* Build configuration list for PBXNativeTarget "PawseLiveActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E6AE768E2F1085C100CA3AAD /* Debug */,
+				E6AE768F2F1085C100CA3AAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E6C1908B2F50EE4C003E5900 /* Build configuration list for PBXNativeTarget "PawseWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E6C1908C2F50EE4C003E5900 /* Debug */,
+				E6C1908D2F50EE4C003E5900 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E6DAEFDC2F7DE31E00E91928 /* Build configuration list for PBXNativeTarget "PawseNotificationService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E6DAEFDD2F7DE31E00E91928 /* Debug */,
+				E6DAEFDE2F7DE31E00E91928 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E6F01B302DE7A529005F0562 /* Build configuration list for PBXNativeTarget "PawseShieldAction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E6F01B2E2DE7A529005F0562 /* Debug */,
+				E6F01B2F2DE7A529005F0562 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E6A0F5302DD282540053FF00 /* XCRemoteSwiftPackageReference "keychain-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/evgenyneu/keychain-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 24.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E6A0F5312DD282540053FF00 /* KeychainSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E6A0F5302DD282540053FF00 /* XCRemoteSwiftPackageReference "keychain-swift" */;
+			productName = KeychainSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E63EBAC22DA046FA00560AA4 /* Project object */;
+}

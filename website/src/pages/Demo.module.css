@@ -1,0 +1,38 @@
+/**
+ * Pawse - K-12 Smartphone Management System
+ *
+ * Copyright (c) 2025-2026 Jackson Thorn
+ *
+ * @file Demo.module.css
+ * @description Demo page responsive styles
+ */
+
+.backButton {
+  padding: 12px 24px;
+}
+
+@media (min-width: 768px) {
+  .backButton {
+    padding: 14px 32px;
+  }
+}
+
+.heading {
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .heading {
+    margin-bottom: 32px;
+  }
+}
+
+.subtitle {
+  margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+  .subtitle {
+    margin-bottom: 24px;
+  }
+}

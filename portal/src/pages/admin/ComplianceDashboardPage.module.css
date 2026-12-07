@@ -1,0 +1,80 @@
+.headerActions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.filtersGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filterSelects {
+    display: flex;
+    gap: 8px;
+}
+
+/* Mobile: hide Details column, shrink Status, show expand */
+@media (max-width: 767px) {
+    .detailsColumn {
+        display: none !important;
+    }
+
+    .complianceTable :global(.ant-table-row-expand-icon-cell),
+    .complianceTable :global(th.ant-table-row-expand-icon-cell) {
+        width: 24px !important;
+        min-width: 24px !important;
+        padding: 0 4px !important;
+    }
+
+    .complianceTable :global(.ant-table-cell) {
+        padding: 8px 6px !important;
+        font-size: 13px;
+    }
+}
+
+/* Desktop: nowrap on student names, hide expand column/rows, restore filter layout */
+@media (min-width: 768px) {
+    .studentName {
+        white-space: nowrap;
+    }
+
+    .complianceTable :global(.ant-table) {
+        table-layout: fixed !important;
+    }
+
+    .complianceTable :global(th:nth-child(2)),
+    .complianceTable :global(td:nth-child(2)) {
+        width: 200px !important;
+    }
+
+    .complianceTable :global(th:nth-child(3)),
+    .complianceTable :global(td:nth-child(3)) {
+        width: 150px !important;
+    }
+
+    .complianceTable :global(.ant-table-row-expand-icon-cell),
+    .complianceTable :global(th.ant-table-row-expand-icon-cell) {
+        display: none !important;
+    }
+
+    .complianceTable :global(.ant-table-expanded-row) {
+        display: none !important;
+    }
+
+    .filtersGrid {
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .filtersGrid > :first-child {
+        max-width: 300px;
+    }
+
+    .filterSelects {
+        max-width: 400px;
+    }
+}
