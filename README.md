@@ -13,7 +13,7 @@ restrictions turned off. Keeping a student reachable in an emergency was a desig
 constraint throughout (see decision 7 for exactly what the code guarantees).
 
 **Pawse is discontinued.** It was never released on the App Store or Google Play and
-has no users. This repository is a single-commit public copy of its code.
+has no users. This repository is a public copy of its code, without its private history.
 
 ## Contents
 
