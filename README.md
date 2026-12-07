@@ -593,3 +593,8 @@ deliberately left on the old name: Apple grants the Family Controls entitlement 
 specific bundle identifiers, and renaming them would have meant requesting it again.
 The Android application ID (`com.lockinapp.student`) also still carries the old name,
 while its Kotlin packages use `com.pawseapp.student`.
+
+## License
+
+None. This code is shared for reading only. All rights reserved: no license is granted to
+use, copy, modify or distribute it.
