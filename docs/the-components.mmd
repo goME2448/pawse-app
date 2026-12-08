@@ -1,0 +1,31 @@
+%% Source of docs/the-components-light.svg and -dark.svg (the README shows those, not this:
+%% GitHub draws pan and zoom controls over a live diagram). Re-render with mermaid-cli:
+%%   npx @mermaid-js/mermaid-cli -i the-components.mmd -o the-components-light.svg -b transparent -c light.json
+%% with light.json {"theme":"default","flowchart":{"htmlLabels":false}}, and the same with "dark" for -dark.svg.
+flowchart LR
+    subgraph School staff
+        PORTAL["Portal<br/>React web app"]
+    end
+    subgraph Student phones
+        IOS["iOS app<br/>Screen Time shields<br/>+ 6 extensions"]
+        AND["Android app<br/>accessibility service<br/>+ blocker screen"]
+    end
+    WEB["Marketing website<br/>React"]
+    API["Backend API<br/>Node.js + Express"]
+    DB[("MongoDB")]
+    EDLINK["EdLink<br/>school roster systems"]
+    APNS["Apple Push<br/>Notification service"]
+    FCM["Firebase Cloud<br/>Messaging"]
+    SES["Amazon SES<br/>email"]
+
+    PORTAL -->|"REST, JWT"| API
+    WEB -->|"contact form"| API
+    IOS -->|"policy sync, heartbeats"| API
+    AND -->|"policy sync, heartbeats"| API
+    PORTAL -.->|"printed setup QR codes"| IOS
+    PORTAL -.->|"printed setup QR codes"| AND
+    API --> DB
+    API -->|"roster sync"| EDLINK
+    API -->|"compliance pings, policy updates"| APNS --> IOS
+    API -->|"compliance pings, policy updates"| FCM --> AND
+    API -->|"sign-in codes, invites"| SES

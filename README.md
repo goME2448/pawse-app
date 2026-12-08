@@ -52,35 +52,10 @@ iOS starts on its own schedule:
 - **PawseLiveActivity**: a lock-screen Live Activity, built but switched off (see
   [what wasn't finished](#what-was-finished-and-what-wasnt)).
 
-```mermaid
-flowchart LR
-    subgraph School staff
-        PORTAL["Portal<br/>React web app"]
-    end
-    subgraph Student phones
-        IOS["iOS app<br/>Screen Time shields<br/>+ 6 extensions"]
-        AND["Android app<br/>accessibility service<br/>+ blocker screen"]
-    end
-    WEB["Marketing website<br/>React"]
-    API["Backend API<br/>Node.js + Express"]
-    DB[("MongoDB")]
-    EDLINK["EdLink<br/>school roster systems"]
-    APNS["Apple Push<br/>Notification service"]
-    FCM["Firebase Cloud<br/>Messaging"]
-    SES["Amazon SES<br/>email"]
-
-    PORTAL -->|"REST, JWT"| API
-    WEB -->|"contact form"| API
-    IOS -->|"policy sync, heartbeats"| API
-    AND -->|"policy sync, heartbeats"| API
-    PORTAL -.->|"printed setup QR codes"| IOS
-    PORTAL -.->|"printed setup QR codes"| AND
-    API --> DB
-    API -->|"roster sync"| EDLINK
-    API -->|"compliance pings, policy updates"| APNS --> IOS
-    API -->|"compliance pings, policy updates"| FCM --> AND
-    API -->|"sign-in codes, invites"| SES
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/the-components-dark.svg">
+  <img src="docs/the-components-light.svg" alt="Diagram: the components">
+</picture>
 
 The backend is the only component that holds data. The portal and both phone apps
 talk to it over REST with JWT bearer tokens. It reaches the phones through Apple's
